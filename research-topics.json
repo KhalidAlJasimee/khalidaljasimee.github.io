@@ -1,0 +1,427 @@
+{
+  "version": "2026-12-06",
+  "topics": [
+    {
+      "slug": "participative-budgeting",
+      "title": "Participative budgeting",
+      "question": "What changes when employees participate in budget setting?",
+      "concept": "Participation refers to involvement in setting or negotiating budget targets. It can convey information and ownership, yet can also create opportunities for slack. Distinguish managerial performance from slack: they are different dependent variables.",
+      "synthesis": "The Iraqi chemical-industry study reports a positive participation–slack association; the industrial-performance study estimates positive mediated performance associations; the public-company study estimates a positive participation–employee performance path. These patterns can coexist, and do not establish that one effect offsets the other.",
+      "future": "Compare both performance and slack in one longitudinal design with budget accuracy and task uncertainty measures.",
+      "publication_ids": [
+        "task-uncertainty-2024",
+        "ict-industrial-performance-2026",
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-01",
+        "ict-industrial-performance-2026-08",
+        "task-uncertainty-2024-01"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/participative-budgeting.html"
+    },
+    {
+      "slug": "budgetary-slack",
+      "title": "Budgetary slack",
+      "question": "Does participation always reduce budgetary slack?",
+      "concept": "Slack is the deliberate gap between a target and an achievable level; it should be distinguished from legitimate uncertainty reserves and forecast errors.",
+      "synthesis": "The reported positive direct path and two positive indirect paths imply that participation need not eliminate slack. The study treats uncertainty as a moderator, not as evidence that all slack is opportunistic.",
+      "future": "Measure strategic misreporting separately from contingency reserves and use actual budget-versus-outcome data.",
+      "publication_ids": [
+        "task-uncertainty-2024"
+      ],
+      "evidence_ids": [
+        "task-uncertainty-2024-01",
+        "task-uncertainty-2024-08",
+        "task-uncertainty-2024-09"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/budgetary-slack.html"
+    },
+    {
+      "slug": "task-uncertainty",
+      "title": "Task uncertainty",
+      "question": "How does task uncertainty change indirect budgeting relationships?",
+      "concept": "Task uncertainty concerns predictability of work requirements and information needs. A moderator changes the strength or direction of a relationship; it is not itself a mediator.",
+      "synthesis": "The two reported moderated indirect coefficients are negative. High-uncertainty conditional rows contain incompatible estimates, p values and confidence limits, so the exact high-uncertainty simple effects remain unresolved.",
+      "future": "Re-estimate simple slopes and conditional indirect effects at predefined values; collect prospective task-change indicators.",
+      "publication_ids": [
+        "task-uncertainty-2024"
+      ],
+      "evidence_ids": [
+        "task-uncertainty-2024-10",
+        "task-uncertainty-2024-11"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/task-uncertainty.html"
+    },
+    {
+      "slug": "public-budgeting",
+      "title": "Public budgeting and institutional performance",
+      "question": "Which budget characteristics are associated with employee performance in state-owned companies?",
+      "concept": "Public-sector budgeting involves resource planning, targets and accountability. This study measures employee performance in state-owned companies, not actual appropriations or nationwide institutional effectiveness.",
+      "synthesis": "All four direct paths are reported positive. Goal difficulty has the largest of the four reported PLS-SEM coefficients. The moderation and configurational findings qualify a simple one-size-fits-all interpretation.",
+      "future": "Link employee survey measures with administrative budget outcomes; compare institutional rules and decision rights across organizations.",
+      "publication_ids": [
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-01",
+        "public-budgeting-2026-04"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/public-budgeting.html"
+    },
+    {
+      "slug": "goal-setting-theory",
+      "title": "Goal-setting theory and budget characteristics",
+      "question": "How do clear, challenging and committed goals relate to budgeting outcomes?",
+      "concept": "Goal-setting theory proposes that specific and challenging goals can focus effort when people possess resources, commitment and feedback. Goal orientation is a related but distinct motivational construct.",
+      "synthesis": "The public-budgeting study reports positive clarity, commitment and difficulty paths. The slack study reports a positive indirect association via goal orientation. Different outcomes and construct definitions prevent pooling.",
+      "future": "Separate goal clarity, difficulty, commitment and goal orientation in measurement; test nonlinear challenge and resource constraints.",
+      "publication_ids": [
+        "public-budgeting-2026",
+        "task-uncertainty-2024"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-02",
+        "public-budgeting-2026-03",
+        "task-uncertainty-2024-08"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/goal-setting-theory.html"
+    },
+    {
+      "slug": "psychological-empowerment",
+      "title": "Psychological empowerment",
+      "question": "When does empowerment strengthen budget–performance associations?",
+      "concept": "Empowerment is operationalized through meaning, competence, self-determination and impact; it is not identical to formal authority or delegated decision rights.",
+      "synthesis": "The authors report positive moderation for participation, clarity and commitment, but not for difficulty. Exact coefficients for the three supported interactions are not reproduced here because Table 5 and the prose disagree on their mapping.",
+      "future": "Estimate conditional slopes with transparent coding and separately measure formal autonomy, resource availability and institutional constraints.",
+      "publication_ids": [
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-05"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/psychological-empowerment.html"
+    },
+    {
+      "slug": "financial-inclusion",
+      "title": "Financial inclusion research landscape",
+      "question": "How has the financial inclusion literature evolved?",
+      "concept": "Financial inclusion concerns access to and use of appropriate financial services. Bibliometric mapping identifies scholarly patterns, not whether inclusion programs work.",
+      "synthesis": "The 2006–2025 Scopus/ABDC corpus covers 1,274 documents across 301 sources. Section 3.6 describes social development, technology, methodological and sustainability clusters. The restricted corpus is not the entirety of global research.",
+      "future": "Extend searches across databases, languages and journal rankings; synthesize policy outcomes using designs that estimate effects.",
+      "publication_ids": [
+        "financial-inclusion-2026"
+      ],
+      "evidence_ids": [
+        "financial-inclusion-2026-01",
+        "financial-inclusion-2026-02",
+        "financial-inclusion-2026-03"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/financial-inclusion.html"
+    },
+    {
+      "slug": "digital-finance",
+      "title": "Digital finance and fintech",
+      "question": "What does bibliometric evidence say about digital finance?",
+      "concept": "Digital finance includes electronically delivered financial services such as mobile payments and banking. Access, adoption, affordability, consumer protection and sustained use are separate outcomes.",
+      "synthesis": "The financial inclusion chapter identifies mobile banking and fintech in its technology-driven keyword cluster. It does not estimate the effect of mobile money on poverty, inclusion or resilience.",
+      "future": "Use household or transaction data and credible comparisons to measure access, welfare and safety; examine privacy and consumer protection.",
+      "publication_ids": [
+        "financial-inclusion-2026"
+      ],
+      "evidence_ids": [
+        "financial-inclusion-2026-03"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/digital-finance.html"
+    },
+    {
+      "slug": "financial-literacy",
+      "title": "Financial literacy and inclusion",
+      "question": "Can financial literacy be inferred to improve inclusion from a bibliometric study?",
+      "concept": "Financial literacy involves knowledge and skills for financial decisions. Its association with inclusion can be confounded by income, education and local access.",
+      "synthesis": "The financial inclusion review offers a research map rather than a quantitative synthesis of literacy interventions. It cannot provide a literacy effect size or establish causality.",
+      "future": "Search intervention evaluations and subgroup studies; distinguish measured knowledge from behavior and access outcomes.",
+      "publication_ids": [
+        "financial-inclusion-2026"
+      ],
+      "evidence_ids": [],
+      "url": "https://khalidaljasimee.github.io/topics/financial-literacy.html"
+    },
+    {
+      "slug": "ai-accounting-auditing",
+      "title": "Artificial intelligence in accounting and auditing education",
+      "question": "What factors are linked to AI acceptance in accounting and auditing?",
+      "concept": "Accounting and auditing applications differ in task and assurance requirements. Acceptance among students is a different outcome from audit quality, error reduction or actual professional deployment.",
+      "synthesis": "In the Spanish student sample, perceived ease of use, usefulness, attitude and subjective norms have positive adoption paths. The Jordanian SME paper concerns wider digital transformation, not an isolated AI intervention.",
+      "future": "Compare student intentions with actual tool use, audit judgment quality, verification accuracy and professional ethics outcomes.",
+      "publication_ids": [
+        "ai-accounting-2025",
+        "organizational-culture-2025"
+      ],
+      "evidence_ids": [
+        "ai-accounting-2025-01",
+        "ai-accounting-2025-02",
+        "ai-accounting-2025-04"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html"
+    },
+    {
+      "slug": "tam-tpb",
+      "title": "Technology Acceptance Model and Theory of Planned Behavior",
+      "question": "Which acceptance constructs are associated with AI technology adoption?",
+      "concept": "TAM highlights perceived usefulness and ease of use. TPB emphasizes attitudes, subjective norms and perceived behavioral control; the study uses selected TAM/TPB constructs, not every TPB component.",
+      "synthesis": "Table 3 reports all four direct paths to adoption. NCA asks a different question about whether a minimum condition is required for a high outcome. Attitude and norms are statistically significant but below the stated practical necessity threshold.",
+      "future": "Test behavior separately from intention, assess omitted perceived behavioral control and replicate in professional populations.",
+      "publication_ids": [
+        "ai-accounting-2025"
+      ],
+      "evidence_ids": [
+        "ai-accounting-2025-01",
+        "ai-accounting-2025-02",
+        "ai-accounting-2025-03",
+        "ai-accounting-2025-04"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/tam-tpb.html"
+    },
+    {
+      "slug": "organizational-culture",
+      "title": "Organizational culture and accounting digitalization",
+      "question": "Does organizational culture necessarily strengthen digital transformation effects?",
+      "concept": "Organizational culture comprises shared norms, values and practices. Interaction signs depend on coding and model specification; a positive main association does not establish a positive interaction.",
+      "synthesis": "The Jordanian SME paper reports negative culture × transformation interactions for both digital accounting and information quality. This qualifies the narrative that supportive culture always enhances transformation effects.",
+      "future": "Plot simple slopes and document scale coding; distinguish innovation-supportive, learning-oriented and control-focused cultural dimensions.",
+      "publication_ids": [
+        "organizational-culture-2025"
+      ],
+      "evidence_ids": [
+        "organizational-culture-2025-03",
+        "organizational-culture-2025-04"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/organizational-culture.html"
+    },
+    {
+      "slug": "digital-transformation",
+      "title": "Digital transformation and modern accounting practices",
+      "question": "How is digital transformation associated with modern accounting in SMEs?",
+      "concept": "Digital transformation involves redesign of workflows and information systems rather than simply installing technology. Digital accounting implementation and quality of information are distinct constructs.",
+      "synthesis": "The survey reports positive transformation paths to both digital accounting and information quality. The technology bundle includes multiple tools; no individual technology treatment effect is isolated.",
+      "future": "Track pre/post adoption outcomes, reconcile reported improvements to audit trails and compare adopters with appropriate controls.",
+      "publication_ids": [
+        "organizational-culture-2025"
+      ],
+      "evidence_ids": [
+        "organizational-culture-2025-01",
+        "organizational-culture-2025-02"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/digital-transformation.html"
+    },
+    {
+      "slug": "accounting-information-quality",
+      "title": "Accounting information quality",
+      "question": "Is digital transformation associated with higher accounting information quality?",
+      "concept": "Information quality encompasses usefulness, accuracy, timeliness and relevance. A survey perception of quality is not the same as independently audited quality.",
+      "synthesis": "The reported path to accounting information quality is positive, while culture's interaction is negative. Neither coefficient alone provides the causal effect of a specific system on reporting errors.",
+      "future": "Measure error rates, reporting delays, completeness and audit adjustments; replicate conditional relationships over time.",
+      "publication_ids": [
+        "organizational-culture-2025"
+      ],
+      "evidence_ids": [
+        "organizational-culture-2025-02",
+        "organizational-culture-2025-04"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/accounting-information-quality.html"
+    },
+    {
+      "slug": "ict-industrial-performance",
+      "title": "ICT and industrial managerial performance",
+      "question": "How does ICT condition the budgeting–performance relationship?",
+      "concept": "ICT can facilitate sharing, coordination and decision support. Capacity and commitment may act as cognitive and motivational pathways, respectively.",
+      "synthesis": "Table 5 reports direct ICT associations; Table 7 reports positive moderation of indirect paths through capacity and commitment. The study concerns managerial performance in industrial firms, not physical production efficiency.",
+      "future": "Evaluate ICT implementation in stages; independently measure digital capabilities and actual managerial outcomes.",
+      "publication_ids": [
+        "ict-industrial-performance-2026"
+      ],
+      "evidence_ids": [
+        "ict-industrial-performance-2026-07",
+        "ict-industrial-performance-2026-11",
+        "ict-industrial-performance-2026-12"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/ict-industrial-performance.html"
+    },
+    {
+      "slug": "staff-capacity",
+      "title": "Staff capacity",
+      "question": "How is staff capacity linked to budgeting and managerial performance?",
+      "concept": "Staff capacity comprises the ability to perform relevant tasks, including competencies and information processing; it is distinct from staffing headcount.",
+      "synthesis": "The reported participation–capacity and capacity–performance paths are positive, with an indirect coefficient 0.047. ICT strengthens the indirect association. These are survey-model estimates.",
+      "future": "Test training and information interventions with repeated skill assessments and managerial outcomes.",
+      "publication_ids": [
+        "ict-industrial-performance-2026"
+      ],
+      "evidence_ids": [
+        "ict-industrial-performance-2026-01",
+        "ict-industrial-performance-2026-02",
+        "ict-industrial-performance-2026-08"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/staff-capacity.html"
+    },
+    {
+      "slug": "organizational-commitment",
+      "title": "Organizational commitment",
+      "question": "Does commitment mediate participation and performance?",
+      "concept": "Organizational commitment concerns attachment to the organization; budget goal commitment concerns a particular target and is not interchangeable.",
+      "synthesis": "The industrial study reports positive participation–commitment and commitment–performance paths. The indirect estimate is small and p=0.049; it deserves careful replication, rather than a claim of a large effect.",
+      "future": "Compare forms of commitment, measure changes over time, and test whether organizational attachment or commitment to budget targets explains outcomes.",
+      "publication_ids": [
+        "ict-industrial-performance-2026"
+      ],
+      "evidence_ids": [
+        "ict-industrial-performance-2026-03",
+        "ict-industrial-performance-2026-04",
+        "ict-industrial-performance-2026-09"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/organizational-commitment.html"
+    },
+    {
+      "slug": "balanced-scorecard",
+      "title": "Balanced scorecard in SME supply chains",
+      "question": "How does balanced scorecard use correlate with financial performance dimensions?",
+      "concept": "The balanced scorecard combines financial and non-financial measures to connect performance monitoring with strategy. This paper measures value management, risk control and cost control.",
+      "synthesis": "The three Pearson correlations are positive. Risk control has the largest reported r. Regression fit labels appear inconsistent, and these correlations do not prove financial improvement.",
+      "future": "Compare implemented scorecard systems and verified cost/risk outcomes longitudinally; report reliability and regression output transparently.",
+      "publication_ids": [
+        "balanced-scorecard-2019"
+      ],
+      "evidence_ids": [
+        "balanced-scorecard-2019-01",
+        "balanced-scorecard-2019-02",
+        "balanced-scorecard-2019-03"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/balanced-scorecard.html"
+    },
+    {
+      "slug": "activity-based-costing",
+      "title": "Activity-based costing and captive pricing",
+      "question": "How can ABC support pricing of complementary services?",
+      "concept": "ABC assigns costs through activity pools and drivers to cost objects. Captive-product pricing concerns complementary offerings whose demand depends on a primary service.",
+      "synthesis": "The 2019 paper argues that activity-based cost visibility could improve secondary internet-service pricing decisions. It is a library-based discussion, with no numerical estimate of savings.",
+      "future": "Pilot ABC on actual service transactions and compare allocation assumptions, cost recovery, demand and margin with traditional costing.",
+      "publication_ids": [
+        "abc-pricing-2019"
+      ],
+      "evidence_ids": [
+        "abc-pricing-2019-01"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/activity-based-costing.html"
+    },
+    {
+      "slug": "supply-chain-management",
+      "title": "Management accounting in supply chains",
+      "question": "What evidence links management accounting techniques to supply-chain decisions?",
+      "concept": "Scorecards support performance monitoring; ABC supports tracing resource consumption. Their roles are complementary but analytically distinct.",
+      "synthesis": "One study reports correlations of scorecard use with three financial performance dimensions, and the other proposes ABC for captive pricing. Neither tests an integrated implementation of both tools.",
+      "future": "Collect supplier-level cost and service metrics; test an integrated framework against separate implementations.",
+      "publication_ids": [
+        "balanced-scorecard-2019",
+        "abc-pricing-2019"
+      ],
+      "evidence_ids": [
+        "balanced-scorecard-2019-03",
+        "abc-pricing-2019-01"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/supply-chain-management.html"
+    },
+    {
+      "slug": "pls-sem",
+      "title": "Partial least squares structural equation modelling (PLS-SEM)",
+      "question": "How should researchers interpret PLS-SEM path estimates?",
+      "concept": "PLS-SEM estimates relationships among constructs under an explicit measurement and structural model. Reliability, convergent/discriminant validity, collinearity and predictive assessment should precede path interpretation.",
+      "synthesis": "These five survey studies use PLS-SEM for paths, interactions or indirect effects. Coefficients from different constructs, samples and scaling are not a common effect size. Bootstrapped p values do not establish identification.",
+      "future": "Check measurement invariance, report bootstrap settings and intervals, and distinguish explanatory association from out-of-sample predictive performance.",
+      "publication_ids": [
+        "public-budgeting-2026",
+        "ict-industrial-performance-2026",
+        "ai-accounting-2025",
+        "organizational-culture-2025",
+        "task-uncertainty-2024"
+      ],
+      "evidence_ids": [],
+      "url": "https://khalidaljasimee.github.io/topics/pls-sem.html"
+    },
+    {
+      "slug": "fsqca",
+      "title": "Fuzzy-set qualitative comparative analysis (fsQCA)",
+      "question": "How can fsQCA complement regression in budgeting research?",
+      "concept": "fsQCA compares calibrated set memberships to evaluate necessary and sufficient configurations. Consistency and coverage measure set relationships, not regression slopes.",
+      "synthesis": "Table 6 reports necessity consistency and Table 7 reports configurational consistency. Solutions 1 and 2 have high consistency; solution 3 has only 0.268 despite top MCDM rank. The two forms of analysis should not be conflated.",
+      "future": "Publish calibration anchors, truth tables, sensitivity checks and case-level configuration membership. Treat low-consistency pathways as exploratory.",
+      "publication_ids": [
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-10",
+        "public-budgeting-2026-11",
+        "public-budgeting-2026-12",
+        "public-budgeting-2026-14"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/fsqca.html"
+    },
+    {
+      "slug": "necessary-condition-analysis",
+      "title": "Necessary condition analysis (NCA)",
+      "question": "What is the difference between necessary conditions and positive regression paths?",
+      "concept": "NCA uses ceiling analysis to estimate whether a condition constrains an outcome; a significant average slope is not proof of necessity. Set-theoretic necessity in fsQCA uses different measures.",
+      "synthesis": "The AI study's CR-FDH d values are largest for ease and usefulness; attitude and norms fall below d>0.10. Its NCA sample reporting is unresolved. The public budgeting study uses fsQCA necessity consistency, not equivalent d effects.",
+      "future": "Check sample sizes, ceiling technique, scope and permutation design; report bottlenecks in their original scale and test stability.",
+      "publication_ids": [
+        "ai-accounting-2025",
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-06",
+        "public-budgeting-2026-07",
+        "public-budgeting-2026-18",
+        "ai-accounting-2025-05",
+        "ai-accounting-2025-06",
+        "ai-accounting-2025-07",
+        "ai-accounting-2025-08"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html"
+    },
+    {
+      "slug": "bibliometric-analysis",
+      "title": "Bibliometric analysis and science mapping",
+      "question": "How can bibliometrics map a research field without overstating evidence?",
+      "concept": "Bibliometrics analyzes bibliographic records, publication counts, citation networks and keyword relationships. It does not synthesize treatment effects by itself.",
+      "synthesis": "The financial inclusion chapter uses Scopus/ABDC restrictions and three tools. Results depend on search terms, database coverage, field age and keyword cleaning.",
+      "future": "Archive search strings, export dates, deduplication rules, keyword thesauri and scripts. Compare corpus boundaries and perform sensitivity analyses.",
+      "publication_ids": [
+        "financial-inclusion-2026"
+      ],
+      "evidence_ids": [
+        "financial-inclusion-2026-01",
+        "financial-inclusion-2026-03"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/bibliometric-analysis.html"
+    },
+    {
+      "slug": "moderated-mediation",
+      "title": "Moderated mediation analysis",
+      "question": "How can indirect associations vary with contextual conditions?",
+      "concept": "Mediation describes a proposed indirect pathway; moderation makes a path conditional on another variable. Moderated mediation evaluates variation in the indirect relationship. Causal interpretations require stronger design assumptions than a cross-sectional model.",
+      "synthesis": "The slack study reports negative moderated indirect coefficients for task uncertainty. The industrial performance study reports positive coefficients for ICT. Different outcomes and contexts mean they are not contradictory or directly comparable.",
+      "future": "Report conditional estimates, intervals and a moderated-mediation index on a declared scale; avoid using inconsistent high-uncertainty rows in the slack paper.",
+      "publication_ids": [
+        "task-uncertainty-2024",
+        "ict-industrial-performance-2026"
+      ],
+      "evidence_ids": [
+        "ict-industrial-performance-2026-11",
+        "ict-industrial-performance-2026-12",
+        "task-uncertainty-2024-10",
+        "task-uncertainty-2024-11"
+      ],
+      "url": "https://khalidaljasimee.github.io/topics/moderated-mediation.html"
+    }
+  ]
+}

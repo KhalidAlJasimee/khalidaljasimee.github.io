@@ -1,0 +1,351 @@
+{
+  "questions": [
+    {
+      "question": "What changes when employees participate in budget setting?",
+      "answer": "The Iraqi chemical-industry study reports a positive participation–slack association; the industrial-performance study estimates positive mediated performance associations; the public-company study estimates a positive participation–employee performance path. These patterns can coexist, and do not establish that one effect offsets the other.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/participative-budgeting.html",
+      "publication_ids": [
+        "task-uncertainty-2024",
+        "ict-industrial-performance-2026",
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-01",
+        "ict-industrial-performance-2026-08",
+        "task-uncertainty-2024-01"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "Does participation always reduce budgetary slack?",
+      "answer": "The reported positive direct path and two positive indirect paths imply that participation need not eliminate slack. The study treats uncertainty as a moderator, not as evidence that all slack is opportunistic.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/budgetary-slack.html",
+      "publication_ids": [
+        "task-uncertainty-2024"
+      ],
+      "evidence_ids": [
+        "task-uncertainty-2024-01",
+        "task-uncertainty-2024-08",
+        "task-uncertainty-2024-09"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How does task uncertainty change indirect budgeting relationships?",
+      "answer": "The two reported moderated indirect coefficients are negative. High-uncertainty conditional rows contain incompatible estimates, p values and confidence limits, so the exact high-uncertainty simple effects remain unresolved.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/task-uncertainty.html",
+      "publication_ids": [
+        "task-uncertainty-2024"
+      ],
+      "evidence_ids": [
+        "task-uncertainty-2024-10",
+        "task-uncertainty-2024-11"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "Which budget characteristics are associated with employee performance in state-owned companies?",
+      "answer": "All four direct paths are reported positive. Goal difficulty has the largest of the four reported PLS-SEM coefficients. The moderation and configurational findings qualify a simple one-size-fits-all interpretation.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/public-budgeting.html",
+      "publication_ids": [
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-01",
+        "public-budgeting-2026-04"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How do clear, challenging and committed goals relate to budgeting outcomes?",
+      "answer": "The public-budgeting study reports positive clarity, commitment and difficulty paths. The slack study reports a positive indirect association via goal orientation. Different outcomes and construct definitions prevent pooling.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/goal-setting-theory.html",
+      "publication_ids": [
+        "public-budgeting-2026",
+        "task-uncertainty-2024"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-02",
+        "public-budgeting-2026-03",
+        "task-uncertainty-2024-08"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "When does empowerment strengthen budget–performance associations?",
+      "answer": "The authors report positive moderation for participation, clarity and commitment, but not for difficulty. Exact coefficients for the three supported interactions are not reproduced here because Table 5 and the prose disagree on their mapping.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/psychological-empowerment.html",
+      "publication_ids": [
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-05"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How has the financial inclusion literature evolved?",
+      "answer": "The 2006–2025 Scopus/ABDC corpus covers 1,274 documents across 301 sources. Section 3.6 describes social development, technology, methodological and sustainability clusters. The restricted corpus is not the entirety of global research.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/financial-inclusion.html",
+      "publication_ids": [
+        "financial-inclusion-2026"
+      ],
+      "evidence_ids": [
+        "financial-inclusion-2026-01",
+        "financial-inclusion-2026-02",
+        "financial-inclusion-2026-03"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "What does bibliometric evidence say about digital finance?",
+      "answer": "The financial inclusion chapter identifies mobile banking and fintech in its technology-driven keyword cluster. It does not estimate the effect of mobile money on poverty, inclusion or resilience.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/digital-finance.html",
+      "publication_ids": [
+        "financial-inclusion-2026"
+      ],
+      "evidence_ids": [
+        "financial-inclusion-2026-03"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "Can financial literacy be inferred to improve inclusion from a bibliometric study?",
+      "answer": "The financial inclusion review offers a research map rather than a quantitative synthesis of literacy interventions. It cannot provide a literacy effect size or establish causality.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/financial-literacy.html",
+      "publication_ids": [
+        "financial-inclusion-2026"
+      ],
+      "evidence_ids": [],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "What factors are linked to AI acceptance in accounting and auditing?",
+      "answer": "In the Spanish student sample, perceived ease of use, usefulness, attitude and subjective norms have positive adoption paths. The Jordanian SME paper concerns wider digital transformation, not an isolated AI intervention.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html",
+      "publication_ids": [
+        "ai-accounting-2025",
+        "organizational-culture-2025"
+      ],
+      "evidence_ids": [
+        "ai-accounting-2025-01",
+        "ai-accounting-2025-02",
+        "ai-accounting-2025-04"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "Which acceptance constructs are associated with AI technology adoption?",
+      "answer": "Table 3 reports all four direct paths to adoption. NCA asks a different question about whether a minimum condition is required for a high outcome. Attitude and norms are statistically significant but below the stated practical necessity threshold.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/tam-tpb.html",
+      "publication_ids": [
+        "ai-accounting-2025"
+      ],
+      "evidence_ids": [
+        "ai-accounting-2025-01",
+        "ai-accounting-2025-02",
+        "ai-accounting-2025-03",
+        "ai-accounting-2025-04"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "Does organizational culture necessarily strengthen digital transformation effects?",
+      "answer": "The Jordanian SME paper reports negative culture × transformation interactions for both digital accounting and information quality. This qualifies the narrative that supportive culture always enhances transformation effects.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/organizational-culture.html",
+      "publication_ids": [
+        "organizational-culture-2025"
+      ],
+      "evidence_ids": [
+        "organizational-culture-2025-03",
+        "organizational-culture-2025-04"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How is digital transformation associated with modern accounting in SMEs?",
+      "answer": "The survey reports positive transformation paths to both digital accounting and information quality. The technology bundle includes multiple tools; no individual technology treatment effect is isolated.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/digital-transformation.html",
+      "publication_ids": [
+        "organizational-culture-2025"
+      ],
+      "evidence_ids": [
+        "organizational-culture-2025-01",
+        "organizational-culture-2025-02"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "Is digital transformation associated with higher accounting information quality?",
+      "answer": "The reported path to accounting information quality is positive, while culture's interaction is negative. Neither coefficient alone provides the causal effect of a specific system on reporting errors.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/accounting-information-quality.html",
+      "publication_ids": [
+        "organizational-culture-2025"
+      ],
+      "evidence_ids": [
+        "organizational-culture-2025-02",
+        "organizational-culture-2025-04"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How does ICT condition the budgeting–performance relationship?",
+      "answer": "Table 5 reports direct ICT associations; Table 7 reports positive moderation of indirect paths through capacity and commitment. The study concerns managerial performance in industrial firms, not physical production efficiency.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/ict-industrial-performance.html",
+      "publication_ids": [
+        "ict-industrial-performance-2026"
+      ],
+      "evidence_ids": [
+        "ict-industrial-performance-2026-07",
+        "ict-industrial-performance-2026-11",
+        "ict-industrial-performance-2026-12"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How is staff capacity linked to budgeting and managerial performance?",
+      "answer": "The reported participation–capacity and capacity–performance paths are positive, with an indirect coefficient 0.047. ICT strengthens the indirect association. These are survey-model estimates.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/staff-capacity.html",
+      "publication_ids": [
+        "ict-industrial-performance-2026"
+      ],
+      "evidence_ids": [
+        "ict-industrial-performance-2026-01",
+        "ict-industrial-performance-2026-02",
+        "ict-industrial-performance-2026-08"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "Does commitment mediate participation and performance?",
+      "answer": "The industrial study reports positive participation–commitment and commitment–performance paths. The indirect estimate is small and p=0.049; it deserves careful replication, rather than a claim of a large effect.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/organizational-commitment.html",
+      "publication_ids": [
+        "ict-industrial-performance-2026"
+      ],
+      "evidence_ids": [
+        "ict-industrial-performance-2026-03",
+        "ict-industrial-performance-2026-04",
+        "ict-industrial-performance-2026-09"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How does balanced scorecard use correlate with financial performance dimensions?",
+      "answer": "The three Pearson correlations are positive. Risk control has the largest reported r. Regression fit labels appear inconsistent, and these correlations do not prove financial improvement.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/balanced-scorecard.html",
+      "publication_ids": [
+        "balanced-scorecard-2019"
+      ],
+      "evidence_ids": [
+        "balanced-scorecard-2019-01",
+        "balanced-scorecard-2019-02",
+        "balanced-scorecard-2019-03"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How can ABC support pricing of complementary services?",
+      "answer": "The 2019 paper argues that activity-based cost visibility could improve secondary internet-service pricing decisions. It is a library-based discussion, with no numerical estimate of savings.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/activity-based-costing.html",
+      "publication_ids": [
+        "abc-pricing-2019"
+      ],
+      "evidence_ids": [
+        "abc-pricing-2019-01"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "What evidence links management accounting techniques to supply-chain decisions?",
+      "answer": "One study reports correlations of scorecard use with three financial performance dimensions, and the other proposes ABC for captive pricing. Neither tests an integrated implementation of both tools.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/supply-chain-management.html",
+      "publication_ids": [
+        "balanced-scorecard-2019",
+        "abc-pricing-2019"
+      ],
+      "evidence_ids": [
+        "balanced-scorecard-2019-03",
+        "abc-pricing-2019-01"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How should researchers interpret PLS-SEM path estimates?",
+      "answer": "These five survey studies use PLS-SEM for paths, interactions or indirect effects. Coefficients from different constructs, samples and scaling are not a common effect size. Bootstrapped p values do not establish identification.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/pls-sem.html",
+      "publication_ids": [
+        "public-budgeting-2026",
+        "ict-industrial-performance-2026",
+        "ai-accounting-2025",
+        "organizational-culture-2025",
+        "task-uncertainty-2024"
+      ],
+      "evidence_ids": [],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How can fsQCA complement regression in budgeting research?",
+      "answer": "Table 6 reports necessity consistency and Table 7 reports configurational consistency. Solutions 1 and 2 have high consistency; solution 3 has only 0.268 despite top MCDM rank. The two forms of analysis should not be conflated.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/fsqca.html",
+      "publication_ids": [
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-10",
+        "public-budgeting-2026-11",
+        "public-budgeting-2026-12",
+        "public-budgeting-2026-14"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "What is the difference between necessary conditions and positive regression paths?",
+      "answer": "The AI study's CR-FDH d values are largest for ease and usefulness; attitude and norms fall below d>0.10. Its NCA sample reporting is unresolved. The public budgeting study uses fsQCA necessity consistency, not equivalent d effects.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html",
+      "publication_ids": [
+        "ai-accounting-2025",
+        "public-budgeting-2026"
+      ],
+      "evidence_ids": [
+        "public-budgeting-2026-06",
+        "public-budgeting-2026-07",
+        "public-budgeting-2026-18",
+        "ai-accounting-2025-05",
+        "ai-accounting-2025-06",
+        "ai-accounting-2025-07",
+        "ai-accounting-2025-08"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How can bibliometrics map a research field without overstating evidence?",
+      "answer": "The financial inclusion chapter uses Scopus/ABDC restrictions and three tools. Results depend on search terms, database coverage, field age and keyword cleaning.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/bibliometric-analysis.html",
+      "publication_ids": [
+        "financial-inclusion-2026"
+      ],
+      "evidence_ids": [
+        "financial-inclusion-2026-01",
+        "financial-inclusion-2026-03"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    },
+    {
+      "question": "How can indirect associations vary with contextual conditions?",
+      "answer": "The slack study reports negative moderated indirect coefficients for task uncertainty. The industrial performance study reports positive coefficients for ICT. Different outcomes and contexts mean they are not contradictory or directly comparable.",
+      "topic_url": "https://khalidaljasimee.github.io/topics/moderated-mediation.html",
+      "publication_ids": [
+        "task-uncertainty-2024",
+        "ict-industrial-performance-2026"
+      ],
+      "evidence_ids": [
+        "ict-industrial-performance-2026-11",
+        "ict-industrial-performance-2026-12",
+        "task-uncertainty-2024-10",
+        "task-uncertainty-2024-11"
+      ],
+      "scope": "Targeted corpus; not comprehensive literature review."
+    }
+  ]
+}

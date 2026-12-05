@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "For research findings, cite the original publications listed in references.bib or references.ris, not this companion resource."
+title: "Al Jasimee Research Hub"
+type: dataset
+authors:
+  - family-names: "Al Jasimee"
+    given-names: "Khalid Hasan"
+    orcid: "https://orcid.org/0000-0002-4425-5035"
+repository-code: "https://github.com/KhalidAlJasimee/khalidaljasimee.github.io"
+url: "https://khalidaljasimee.github.io/"

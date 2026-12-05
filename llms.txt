@@ -1,21 +1,53 @@
 # Al Jasimee Research Hub
 
-> Research discovery resource for eight publications by Khalid Hasan Al Jasimee and coauthors, 2019–2026. Pages contain research summaries, not publisher abstracts. Cite the original publications and verify findings and limitations against the original text.
+> Eight original publications and research companions. Cite the published sources, not the companion pages. Selected evidence, not independent replication. Experimental resource; does not guarantee AI indexing.
 
-## Research publications
+## Publications
+- [Goal-setting meets public budgeting: How budget characteristics drive institutional development, a symmetric–asymmetric hybrid approach (PLS-SEM, fsQCA) with MCDM analysis](https://khalidaljasimee.github.io/public-budgeting-2026.html): Psychological empowerment moderated associations of budget participation, goal clarity and goal commitment with performance; the goal difficulty interaction was not significant. The study reports multiple fsQCA configurations and identifies commitment and participation as top MCDM priorities. Source: https://doi.org/10.1016/j.ssaho.2026.102886
+- [Mapping Two Decades of Financial Inclusion Research: A Bibliometric Review Based on the ABDC-Ranked Journals](https://khalidaljasimee.github.io/financial-inclusion-2026.html): Section 3.6 and Figure 7 describe four keyword clusters: social development, technology-driven research, methodological approaches and sustainability. The corpus contains 1,274 documents across 301 sources; publication output rose after 2010. Source: https://doi.org/10.1007/978-3-032-15806-2_11
+- [Predicting the performance of industrial enterprises through ICT-enabled processes: the interplay of staff capacity and organizational commitment](https://khalidaljasimee.github.io/ict-industrial-performance-2026.html): Staff capacity and organizational commitment mediated associations between participative budgeting and managerial performance. ICT strengthened both indirect relationships (Table 7). Source: https://doi.org/10.1108/BPMJ-06-2025-0912
+- [Identifying NCA for Artificial Intelligence in Accounting and Auditing: Evidence from TAM and TPB Models](https://khalidaljasimee.github.io/ai-accounting-2025.html): Table 3 reports positive associations of perceived usefulness, perceived ease of use, attitude and subjective norms with technology adoption. Ease of use has the largest reported direct path coefficient. Source: https://doi.org/10.24818/18423264/59.4.25.06
+- [The Role of Organizational Culture in Digital Transformation and Modern Accounting Practices Among Jordanian SMEs](https://khalidaljasimee.github.io/organizational-culture-2025.html): Digital transformation was positively associated with accounting digitalization and accounting information quality. Table 6 reports negative interaction coefficients for organizational culture in both relationships. Source: https://doi.org/10.3390/jrfm18030147
+- [Decoding task uncertainty: moderating effects on participative budgeting and budgetary slack dynamics](https://khalidaljasimee.github.io/task-uncertainty-2024.html): Participative budgeting was positively associated with budgetary slack. Goal orientation and job-relevant information mediated the association, and task uncertainty weakened the mediation relationships. Source: https://doi.org/10.1080/14783363.2024.2332897
+- [The Role of Balanced Scorecard to Raise the Financial Performance of SME’s Supply Chain](https://khalidaljasimee.github.io/balanced-scorecard-2019.html): Positive correlations between balanced scorecard and value management (r=0.434), risk control (r=0.553) and cost control (r=0.506). Source: https://excelingtech.co.uk/ojs/index.php/IJSCM/article/view/2361
+- [Investigating the Effect of Using Activity Based Costing (ABC) on Captive Product Pricing System in Internet Supply Chain Services](https://khalidaljasimee.github.io/abc-pricing-2019.html): The authors propose that ABC can improve cost identification and support more competitive pricing of secondary internet supply-chain services. Source: https://ojs.excelingtech.co.uk/index.php/IJSCM/article/view/2525
 
-- [Goal-setting meets public budgeting: How budget characteristics drive institutional development, a symmetric–asymmetric hybrid approach (PLS-SEM, fsQCA) with MCDM analysis](https://khalidaljasimee.github.io/public-budgeting-2026.html): Psychological empowerment moderated associations of budget participation, goal clarity and goal commitment with performance; the goal difficulty interaction was not significant. The study reports multiple fsQCA configurations and identifies commitment and participation as top MCDM priorities. Original publication: https://doi.org/10.1016/j.ssaho.2026.102886
-- [Mapping Two Decades of Financial Inclusion Research: A Bibliometric Review Based on the ABDC-Ranked Journals](https://khalidaljasimee.github.io/financial-inclusion-2026.html): Four major clusters: financial access and development, digital finance and fintech, financial literacy, and inclusive growth. The authors report 301 sources and notable growth after 2010. Original publication: https://doi.org/10.1007/978-3-032-15806-2_11
-- [Predicting the performance of industrial enterprises through ICT-enabled processes: the interplay of staff capacity and organizational commitment](https://khalidaljasimee.github.io/ict-industrial-performance-2026.html): Staff capacity and organizational commitment mediated associations between participative budgeting and managerial performance. ICT strengthened both indirect relationships (Table 7). Original publication: https://doi.org/10.1108/BPMJ-06-2025-0912
-- [Identifying NCA for Artificial Intelligence in Accounting and Auditing: Evidence from TAM and TPB Models](https://khalidaljasimee.github.io/ai-accounting-2025.html): Table 3 reports positive associations of perceived usefulness, perceived ease of use, attitude and subjective norms with technology adoption. Ease of use has the largest reported direct path coefficient. Original publication: https://doi.org/10.24818/18423264/59.4.25.06
-- [The Role of Organizational Culture in Digital Transformation and Modern Accounting Practices Among Jordanian SMEs](https://khalidaljasimee.github.io/organizational-culture-2025.html): Digital transformation was positively associated with accounting digitalization and accounting information quality. Table 6 reports negative interaction coefficients for organizational culture in both relationships. Original publication: https://doi.org/10.3390/jrfm18030147
-- [Decoding task uncertainty: moderating effects on participative budgeting and budgetary slack dynamics](https://khalidaljasimee.github.io/task-uncertainty-2024.html): Participative budgeting was positively associated with budgetary slack. Goal orientation and job-relevant information mediated the association, and task uncertainty weakened the mediation relationships. Original publication: https://doi.org/10.1080/14783363.2024.2332897
-- [The Role of Balanced Scorecard to Raise the Financial Performance of SME’s Supply Chain](https://khalidaljasimee.github.io/balanced-scorecard-2019.html): Positive correlations between balanced scorecard and value management (r=0.434), risk control (r=0.553) and cost control (r=0.506).
-- [Investigating the Effect of Using Activity Based Costing (ABC) on Captive Product Pricing System in Internet Supply Chain Services](https://khalidaljasimee.github.io/abc-pricing-2019.html): The authors propose that ABC can improve cost identification and support more competitive pricing of secondary internet supply-chain services.
+## Research topics
+- [Participative budgeting](https://khalidaljasimee.github.io/topics/participative-budgeting.html): What changes when employees participate in budget setting?
+- [Budgetary slack](https://khalidaljasimee.github.io/topics/budgetary-slack.html): Does participation always reduce budgetary slack?
+- [Task uncertainty](https://khalidaljasimee.github.io/topics/task-uncertainty.html): How does task uncertainty change indirect budgeting relationships?
+- [Public budgeting and institutional performance](https://khalidaljasimee.github.io/topics/public-budgeting.html): Which budget characteristics are associated with employee performance in state-owned companies?
+- [Goal-setting theory and budget characteristics](https://khalidaljasimee.github.io/topics/goal-setting-theory.html): How do clear, challenging and committed goals relate to budgeting outcomes?
+- [Psychological empowerment](https://khalidaljasimee.github.io/topics/psychological-empowerment.html): When does empowerment strengthen budget–performance associations?
+- [Financial inclusion research landscape](https://khalidaljasimee.github.io/topics/financial-inclusion.html): How has the financial inclusion literature evolved?
+- [Digital finance and fintech](https://khalidaljasimee.github.io/topics/digital-finance.html): What does bibliometric evidence say about digital finance?
+- [Financial literacy and inclusion](https://khalidaljasimee.github.io/topics/financial-literacy.html): Can financial literacy be inferred to improve inclusion from a bibliometric study?
+- [Artificial intelligence in accounting and auditing education](https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html): What factors are linked to AI acceptance in accounting and auditing?
+- [Technology Acceptance Model and Theory of Planned Behavior](https://khalidaljasimee.github.io/topics/tam-tpb.html): Which acceptance constructs are associated with AI technology adoption?
+- [Organizational culture and accounting digitalization](https://khalidaljasimee.github.io/topics/organizational-culture.html): Does organizational culture necessarily strengthen digital transformation effects?
+- [Digital transformation and modern accounting practices](https://khalidaljasimee.github.io/topics/digital-transformation.html): How is digital transformation associated with modern accounting in SMEs?
+- [Accounting information quality](https://khalidaljasimee.github.io/topics/accounting-information-quality.html): Is digital transformation associated with higher accounting information quality?
+- [ICT and industrial managerial performance](https://khalidaljasimee.github.io/topics/ict-industrial-performance.html): How does ICT condition the budgeting–performance relationship?
+- [Staff capacity](https://khalidaljasimee.github.io/topics/staff-capacity.html): How is staff capacity linked to budgeting and managerial performance?
+- [Organizational commitment](https://khalidaljasimee.github.io/topics/organizational-commitment.html): Does commitment mediate participation and performance?
+- [Balanced scorecard in SME supply chains](https://khalidaljasimee.github.io/topics/balanced-scorecard.html): How does balanced scorecard use correlate with financial performance dimensions?
+- [Activity-based costing and captive pricing](https://khalidaljasimee.github.io/topics/activity-based-costing.html): How can ABC support pricing of complementary services?
+- [Management accounting in supply chains](https://khalidaljasimee.github.io/topics/supply-chain-management.html): What evidence links management accounting techniques to supply-chain decisions?
+- [Partial least squares structural equation modelling (PLS-SEM)](https://khalidaljasimee.github.io/topics/pls-sem.html): How should researchers interpret PLS-SEM path estimates?
+- [Fuzzy-set qualitative comparative analysis (fsQCA)](https://khalidaljasimee.github.io/topics/fsqca.html): How can fsQCA complement regression in budgeting research?
+- [Necessary condition analysis (NCA)](https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html): What is the difference between necessary conditions and positive regression paths?
+- [Bibliometric analysis and science mapping](https://khalidaljasimee.github.io/topics/bibliometric-analysis.html): How can bibliometrics map a research field without overstating evidence?
+- [Moderated mediation analysis](https://khalidaljasimee.github.io/topics/moderated-mediation.html): How can indirect associations vary with contextual conditions?
 
-## Bibliographic resources
-
-- [Research metadata (JSON)](https://khalidaljasimee.github.io/research.json)
-- [BibTeX references](https://khalidaljasimee.github.io/references.bib)
-- [Researcher ORCID](https://orcid.org/0000-0002-4425-5035)
-- [Sitemap](https://khalidaljasimee.github.io/sitemap.xml)
+## Data and navigation
+- [evidence/index.html](https://khalidaljasimee.github.io/evidence/index.html)
+- [references.html](https://khalidaljasimee.github.io/references.html)
+- [editorial-policy.html](https://khalidaljasimee.github.io/editorial-policy.html)
+- [publications.json](https://khalidaljasimee.github.io/publications.json)
+- [research-evidence.json](https://khalidaljasimee.github.io/research-evidence.json)
+- [research-topics.json](https://khalidaljasimee.github.io/research-topics.json)
+- [research-questions.json](https://khalidaljasimee.github.io/research-questions.json)
+- [references.bib](https://khalidaljasimee.github.io/references.bib)
+- [references.ris](https://khalidaljasimee.github.io/references.ris)
+- [llms-full.txt](https://khalidaljasimee.github.io/llms-full.txt)
+- [sitemap.xml](https://khalidaljasimee.github.io/sitemap.xml)

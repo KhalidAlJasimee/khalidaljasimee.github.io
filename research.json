@@ -4,9 +4,11 @@
     "affiliation": "University of Al-Qadisiyah, Iraq",
     "orcid": "https://orcid.org/0000-0002-4425-5035",
     "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57207939527",
-    "sciprofiles": "https://sciprofiles.com/profile/2998878"
+    "sciprofiles": "https://sciprofiles.com/profile/2998878",
+    "university": "https://staff.qu.edu.iq/ar/%40/khalid.hasan",
+    "researchgate": "https://www.researchgate.net/profile/Khalid-Hasan-Al-Jasimee"
   },
-  "status": "Eight publications. Paraphrased summaries with source references; not an independent statistical audit. Cite original works.",
+  "status": "Eight original publications. Research companions and selected table-level evidence, not an independent replication. Cite original works.",
   "publications": [
     {
       "id": "public-budgeting-2026",
@@ -41,12 +43,28 @@
       ],
       "method": "Survey of 304 managers in Iraqi state-owned companies; Goal Setting Theory; PLS-SEM, fsQCA and MCDM.",
       "findings": "Psychological empowerment moderated associations of budget participation, goal clarity and goal commitment with performance; the goal difficulty interaction was not significant. The study reports multiple fsQCA configurations and identifies commitment and participation as top MCDM priorities.",
-      "limitations": "Cross-sectional, single-country setting. Table 5 and section 4.1.2 differ in some moderation labels; verify exact estimates and intervals. Do not interpret low-consistency configurations as robust sufficient pathways.",
+      "limitations": "Cross-sectional purposive sample in Iraq. Table 5 and section 4.1.2 disagree on the mapping of three empowerment coefficients; Table 7 solution 3 has consistency 0.268 despite top MCDM ranking. The table confidence-limit columns also require verification.",
       "evidence": "PDF pp. 1, 8–11; Tables 5–8.",
       "example": "Alhasnawi et al. (2026) reported that psychological empowerment strengthens associations of participation, clarity and goal commitment with employee performance in Iraqi state-owned companies.",
       "ar": "دراسة على 304 مديرين في الشركات العامة العراقية عن خصائص الموازنة والتمكين النفسي والأداء.",
       "question": "How does psychological empowerment moderate the association between budget characteristics and employee performance?",
-      "kind": "ScholarlyArticle"
+      "kind": "ScholarlyArticle",
+      "source_url": "https://doi.org/10.1016/j.ssaho.2026.102886",
+      "sample_size": 304,
+      "sample_unit": "respondents",
+      "author_names": [
+        "Alhasnawi, Mushtaq Yousif",
+        "Salah, Mohammed",
+        "Al Jasimee, Khalid Hasan",
+        "Al Balghouni, Amira",
+        "Alshdaifat, Sajead Mowafaq",
+        "Muhsen, Yousif Raad",
+        "Alnoor, Alhamzah"
+      ],
+      "apa7": "Alhasnawi, M. Y., Salah, M., Al Jasimee, K. H., Al Balghouni, A., Alshdaifat, S. M., Muhsen, Y. R., & Alnoor, A. (2026). Goal-setting meets public budgeting: How budget characteristics drive institutional development, a symmetric–asymmetric hybrid approach (PLS-SEM, fsQCA) with MCDM analysis. Social Sciences & Humanities Open, 13, Article 102886. https://doi.org/10.1016/j.ssaho.2026.102886",
+      "harvard": "Alhasnawi, M. Y., Salah, M., Al Jasimee, K. H., Al Balghouni, A., Alshdaifat, S. M., Muhsen, Y. R., Alnoor, A. (2026) ‘Goal-setting meets public budgeting: How budget characteristics drive institutional development, a symmetric–asymmetric hybrid approach (PLS-SEM, fsQCA) with MCDM analysis’, Social Sciences & Humanities Open, 13, article 102886. https://doi.org/10.1016/j.ssaho.2026.102886",
+      "evidence_url": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html",
+      "provenance": "Original uploaded PDF; bibliographic data from article front matter and existing catalogue. See evidence notes for uncertainties."
     },
     {
       "id": "financial-inclusion-2026",
@@ -78,13 +96,37 @@
         "Biblioshiny"
       ],
       "method": "Bibliometric analysis of 1,274 English-language documents in Scopus-indexed ABDC-ranked journals, 2006–2025; biblioMagika, Biblioshiny and VOSviewer. Search dated 25 August 2025.",
-      "findings": "Four major clusters: financial access and development, digital finance and fintech, financial literacy, and inclusive growth. The authors report 301 sources and notable growth after 2010.",
+      "findings": "Section 3.6 and Figure 7 describe four keyword clusters: social development, technology-driven research, methodological approaches and sustainability. The corpus contains 1,274 documents across 301 sources; publication output rose after 2010.",
       "limitations": "Restricted to Scopus, ABDC-ranked journals and English-language documents. Descriptive mapping, not an effect-size meta-analysis.",
-      "evidence": "Printed pp. 171–176, 185–186; Figure 1.",
-      "example": "Al Jasimee et al. (2026) identified four major thematic streams in a bibliometric review of 1,274 documents in ABDC-ranked journals.",
+      "evidence": "Printed pp. 174–176 (methods and corpus); pp. 180–181, Figure 7 (keyword clusters); pp. 185–186 (limitations).",
+      "example": "Al Jasimee et al. (2026) mapped social development, technology, methodology and sustainability themes in a bibliometric corpus of 1,274 documents.",
       "ar": "مراجعة ببليومترية لـ1274 وثيقة عن الشمول المالي خلال 2006–2025.",
       "question": "What are the main thematic streams in financial inclusion research?",
-      "kind": "Chapter"
+      "kind": "Chapter",
+      "source_url": "https://doi.org/10.1007/978-3-032-15806-2_11",
+      "sample_size": 1274,
+      "sample_unit": "documents",
+      "author_names": [
+        "Al Jasimee, Khalid Hasan",
+        "Almasoodi, Muthana Faaeq",
+        "Alhasnawi, Mushtaq Yousif",
+        "Al Sinawi, Saleh",
+        "Al-Hchaimi, Ahmed Abbas Jasim",
+        "Muhsen, Yousif Raad"
+      ],
+      "apa7": "Al Jasimee, K. H., Almasoodi, M. F., Alhasnawi, M. Y., Al Sinawi, S., Al-Hchaimi, A. A. J., & Muhsen, Y. R. (2026). Mapping two decades of financial inclusion research: A bibliometric review based on the ABDC-ranked journals. In V. Tiberius, A. M. Alnoor, M. Valeri, K. Dahleez, & M. S. Alazzawi (Eds.), Beyond intelligent systems: Navigating the power of the agentic artificial intelligence for driving innovation (pp. 171–188). Springer. https://doi.org/10.1007/978-3-032-15806-2_11",
+      "harvard": "Al Jasimee, K. H., Almasoodi, M. F., Alhasnawi, M. Y., Al Sinawi, S., Al-Hchaimi, A. A. J., Muhsen, Y. R. (2026) ‘Mapping Two Decades of Financial Inclusion Research: A Bibliometric Review Based on the ABDC-Ranked Journals’, in Tiberius, V. et al. (eds.) Beyond intelligent systems: Navigating the power of the agentic artificial intelligence for driving innovation. Springer, pp. 171–188. https://doi.org/10.1007/978-3-032-15806-2_11",
+      "evidence_url": "https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html",
+      "provenance": "Original uploaded PDF; bibliographic data from article front matter and existing catalogue. See evidence notes for uncertainties.",
+      "editors": [
+        "Tiberius, Victor",
+        "Alnoor, Alhamzah Malik",
+        "Valeri, Marco",
+        "Dahleez, Khalid",
+        "Alazzawi, Mohammed Salah"
+      ],
+      "publisher": "Springer",
+      "book_title": "Beyond intelligent systems: Navigating the power of the agentic artificial intelligence for driving innovation"
     },
     {
       "id": "ict-industrial-performance-2026",
@@ -116,7 +158,18 @@
       "example": "Blanco-Encomienda and Al Jasimee (2026) reported that staff capacity and organizational commitment mediate the association between participative budgeting and managerial performance, with ICT strengthening both indirect relationships.",
       "ar": "تتوسط قدرات العاملين والالتزام التنظيمي علاقة الموازنة التشاركية بالأداء الإداري، وتعدل تكنولوجيا المعلومات والاتصالات تلك العلاقات.",
       "question": "How does ICT moderate participative budgeting and managerial performance?",
-      "kind": "ScholarlyArticle"
+      "kind": "ScholarlyArticle",
+      "source_url": "https://doi.org/10.1108/BPMJ-06-2025-0912",
+      "sample_size": 1040,
+      "sample_unit": "respondents",
+      "author_names": [
+        "Blanco-Encomienda, Francisco Javier",
+        "Al Jasimee, Khalid Hasan"
+      ],
+      "apa7": "Blanco-Encomienda, F. J., & Al Jasimee, K. H. (2026). Predicting the performance of industrial enterprises through ICT-enabled processes: The interplay of staff capacity and organizational commitment. Business Process Management Journal, 32(8), 1–27. https://doi.org/10.1108/BPMJ-06-2025-0912",
+      "harvard": "Blanco-Encomienda, F. J., Al Jasimee, K. H. (2026) ‘Predicting the performance of industrial enterprises through ICT-enabled processes: the interplay of staff capacity and organizational commitment’, Business Process Management Journal, 32(8), pp. 1–27. https://doi.org/10.1108/BPMJ-06-2025-0912",
+      "evidence_url": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html",
+      "provenance": "Original uploaded PDF; bibliographic data from article front matter and existing catalogue. See evidence notes for uncertainties."
     },
     {
       "id": "ai-accounting-2025",
@@ -146,12 +199,24 @@
       ],
       "method": "Survey of accounting and auditing students in Spanish universities; PLS-SEM and necessary condition analysis. Methods report 571 valid responses.",
       "findings": "Table 3 reports positive associations of perceived usefulness, perceived ease of use, attitude and subjective norms with technology adoption. Ease of use has the largest reported direct path coefficient.",
-      "limitations": "Student and cross-sectional sample; do not extrapolate directly to practicing auditors. Table 4 reports a different observation count in part of a row; verify NCA sample size and bottleneck thresholds before quoting them.",
+      "limitations": "Cross-sectional student sample. Methods report 571 valid responses; Table 4 reports 156 observations in two cells and an anomalous Y maximum. NCA effective sample size is unresolved; do not treat all four conditions as practically necessary under the stated d > 0.10 rule.",
       "evidence": "Printed pp. 103, 107–112; Tables 3–5.",
       "example": "Al Jasimee et al. (2025) reported positive associations of perceived ease of use, perceived usefulness, attitudes and subjective norms with AI adoption among accounting and auditing students.",
       "ar": "تبحث الدراسة عوامل تبني الذكاء الاصطناعي لدى طلبة المحاسبة والتدقيق باستخدام TAM وTPB وNCA.",
       "question": "Which factors are associated with AI adoption in accounting education?",
-      "kind": "ScholarlyArticle"
+      "kind": "ScholarlyArticle",
+      "source_url": "https://doi.org/10.24818/18423264/59.4.25.06",
+      "sample_size": 571,
+      "sample_unit": "respondents",
+      "author_names": [
+        "Al Jasimee, Khalid Hasan",
+        "Hashim, Hasan Talib",
+        "Hijazin, Areej"
+      ],
+      "apa7": "Al Jasimee, K. H., Hashim, H. T., & Hijazin, A. (2025). Identifying NCA for artificial intelligence in accounting and auditing: Evidence from TAM and TPB models. Economic Computation and Economic Cybernetics Studies and Research, 59(4), 98–113. https://doi.org/10.24818/18423264/59.4.25.06",
+      "harvard": "Al Jasimee, K. H., Hashim, H. T., Hijazin, A. (2025) ‘Identifying NCA for Artificial Intelligence in Accounting and Auditing: Evidence from TAM and TPB Models’, Economic Computation and Economic Cybernetics Studies and Research, 59(4), pp. 98–113. https://doi.org/10.24818/18423264/59.4.25.06",
+      "evidence_url": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html",
+      "provenance": "Original uploaded PDF; bibliographic data from article front matter and existing catalogue. See evidence notes for uncertainties."
     },
     {
       "id": "organizational-culture-2025",
@@ -187,7 +252,22 @@
       "example": "Hasan et al. (2025) reported positive associations of digital transformation with accounting digitalization and accounting information quality, with significant negative organizational culture interaction coefficients.",
       "ar": "دراسة على 480 موظفاً إدارياً في شركات أردنية صغيرة ومتوسطة حول التحول الرقمي وجودة المعلومات المحاسبية والثقافة التنظيمية.",
       "question": "How does organizational culture moderate digital transformation in accounting?",
-      "kind": "ScholarlyArticle"
+      "kind": "ScholarlyArticle",
+      "source_url": "https://doi.org/10.3390/jrfm18030147",
+      "sample_size": 480,
+      "sample_unit": "respondents",
+      "author_names": [
+        "Hasan, Elina F.",
+        "Alzuod, Mohammad Abdalkarim",
+        "Al Jasimee, Khalid Hasan",
+        "Alshdaifat, Sajead Mowafaq",
+        "Hijazin, Areej Faeik",
+        "Khrais, Laith T."
+      ],
+      "apa7": "Hasan, E. F., Alzuod, M. A., Al Jasimee, K. H., Alshdaifat, S. M., Hijazin, A. F., & Khrais, L. T. (2025). The role of organizational culture in digital transformation and modern accounting practices among jordanian SMES. Journal of Risk and Financial Management, 18(3), Article 147. https://doi.org/10.3390/jrfm18030147",
+      "harvard": "Hasan, E. F., Alzuod, M. A., Al Jasimee, K. H., Alshdaifat, S. M., Hijazin, A. F., Khrais, L. T. (2025) ‘The Role of Organizational Culture in Digital Transformation and Modern Accounting Practices Among Jordanian SMEs’, Journal of Risk and Financial Management, 18(3), article 147. https://doi.org/10.3390/jrfm18030147",
+      "evidence_url": "https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html",
+      "provenance": "Original uploaded PDF; bibliographic data from article front matter and existing catalogue. See evidence notes for uncertainties."
     },
     {
       "id": "task-uncertainty-2024",
@@ -214,12 +294,23 @@
       ],
       "method": "Survey of 248 valid respondents in Iraqi chemical industry units; PLS-SEM and conditional process modelling.",
       "findings": "Participative budgeting was positively associated with budgetary slack. Goal orientation and job-relevant information mediated the association, and task uncertainty weakened the mediation relationships.",
-      "limitations": "Restricted industry setting and self-reported responses. Table 4 and narrative differ on some significance values; Table 5 contains inconsistent high-uncertainty estimates and intervals. Verify exact values before citing.",
+      "limitations": "Self-reported survey in Iraqi chemical industry. Table 4 and prose disagree on some p values; Table 5 high-uncertainty rows report incompatible estimates and intervals. Use clearly labelled table values for other paths; do not cite the high-uncertainty conditional estimates.",
       "evidence": "PDF pp. 8–9, 11–14; Tables 4–5.",
       "example": "Al Jasimee and Blanco-Encomienda (2024) reported that goal orientation and job-relevant information mediate the association between participative budgeting and budgetary slack, with task uncertainty weakening the indirect relationships.",
       "ar": "يتوسط التوجه نحو الأهداف والمعلومات ذات الصلة بالعمل علاقة الموازنة التشاركية بالتراخي الموازني؛ ويضعف عدم التأكد من المهام مساري الوساطة.",
       "question": "How does task uncertainty shape the relationship between participative budgeting and budgetary slack?",
-      "kind": "ScholarlyArticle"
+      "kind": "ScholarlyArticle",
+      "source_url": "https://doi.org/10.1080/14783363.2024.2332897",
+      "sample_size": 248,
+      "sample_unit": "respondents",
+      "author_names": [
+        "Al Jasimee, Khalid Hasan",
+        "Blanco-Encomienda, Francisco Javier"
+      ],
+      "apa7": "Al Jasimee, K. H., & Blanco-Encomienda, F. J. (2024). Decoding task uncertainty: Moderating effects on participative budgeting and budgetary slack dynamics. Total Quality Management & Business Excellence, 35(7–8), 739–757. https://doi.org/10.1080/14783363.2024.2332897",
+      "harvard": "Al Jasimee, K. H., Blanco-Encomienda, F. J. (2024) ‘Decoding task uncertainty: moderating effects on participative budgeting and budgetary slack dynamics’, Total Quality Management & Business Excellence, 35(7–8), pp. 739–757. https://doi.org/10.1080/14783363.2024.2332897",
+      "evidence_url": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html",
+      "provenance": "Original uploaded PDF; bibliographic data from article front matter and existing catalogue. See evidence notes for uncertainties."
     },
     {
       "id": "balanced-scorecard-2019",
@@ -251,7 +342,19 @@
       "example": "Al Jasimee et al. (2019) reported positive correlations between balanced scorecard use and value management, risk control and cost control in SME supply chains.",
       "ar": "دراسة ارتباطية على 286 مشاركاً عن بطاقة الأداء المتوازن والأداء المالي.",
       "question": "How is balanced scorecard use associated with SME supply chain financial performance?",
-      "kind": "ScholarlyArticle"
+      "kind": "ScholarlyArticle",
+      "source_url": "https://excelingtech.co.uk/ojs/index.php/IJSCM/article/view/2361",
+      "sample_size": 286,
+      "sample_unit": "respondents",
+      "author_names": [
+        "Al Jasimee, Khalid Hasan",
+        "Malik, Ghaith Hakim",
+        "Hashim, Hasan Talib"
+      ],
+      "apa7": "Al Jasimee, K. H., Malik, G. H., & Hashim, H. T. (2019). The role of balanced scorecard to raise the financial performance of SME’s supply chain. International Journal of Supply Chain Management, 8(1), 349–352. https://excelingtech.co.uk/ojs/index.php/IJSCM/article/view/2361",
+      "harvard": "Al Jasimee, K. H., Malik, G. H., Hashim, H. T. (2019) ‘The Role of Balanced Scorecard to Raise the Financial Performance of SME’s Supply Chain’, International Journal of Supply Chain Management, 8(1), pp. 349–352. https://excelingtech.co.uk/ojs/index.php/IJSCM/article/view/2361",
+      "evidence_url": "https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html",
+      "provenance": "Original uploaded PDF; bibliographic data from article front matter and existing catalogue. See evidence notes for uncertainties."
     },
     {
       "id": "abc-pricing-2019",
@@ -282,7 +385,25 @@
       "example": "Malik et al. (2019) proposed activity-based costing as a tool to improve cost identification and pricing decisions for captive secondary services.",
       "ar": "مراجعة وصفية تقترح تطبيق التكلفة على أساس النشاط لتسعير الخدمات الثانوية.",
       "question": "How can activity-based costing support captive product pricing?",
-      "kind": "ScholarlyArticle"
+      "kind": "ScholarlyArticle",
+      "source_url": "https://ojs.excelingtech.co.uk/index.php/IJSCM/article/view/2525",
+      "sample_size": null,
+      "sample_unit": null,
+      "author_names": [
+        "Malik, Ghaith Hakim",
+        "Al Jasimee, Khalid Hasan",
+        "Alhasan, Gnan Abed Kachi"
+      ],
+      "apa7": "Malik, G. H., Al Jasimee, K. H., & Alhasan, G. A. K. (2019). Investigating the effect of using activity based costing (ABC) on captive product pricing system in internet supply chain services. International Journal of Supply Chain Management, 8(1), 400–404. https://ojs.excelingtech.co.uk/index.php/IJSCM/article/view/2525",
+      "harvard": "Malik, G. H., Al Jasimee, K. H., Alhasan, G. A. K. (2019) ‘Investigating the Effect of Using Activity Based Costing (ABC) on Captive Product Pricing System in Internet Supply Chain Services’, International Journal of Supply Chain Management, 8(1), pp. 400–404. https://ojs.excelingtech.co.uk/index.php/IJSCM/article/view/2525",
+      "evidence_url": "https://khalidaljasimee.github.io/evidence/abc-pricing-2019.html",
+      "provenance": "Original uploaded PDF; bibliographic data from article front matter and existing catalogue. See evidence notes for uncertainties."
     }
-  ]
+  ],
+  "resources": {
+    "topics": "https://khalidaljasimee.github.io/research-topics.json",
+    "evidence": "https://khalidaljasimee.github.io/research-evidence.json",
+    "questions": "https://khalidaljasimee.github.io/research-questions.json",
+    "publications": "https://khalidaljasimee.github.io/publications.json"
+  }
 }
