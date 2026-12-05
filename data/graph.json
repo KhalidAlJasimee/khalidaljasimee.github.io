@@ -1014,6 +1014,12 @@
       "type": "Measurement",
       "label": "Impact — measurement metrics",
       "url": "https://khalidaljasimee.github.io/atlas.html"
+    },
+    {
+      "id": "https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m5",
+      "type": "Measurement",
+      "label": "Task uncertainty — measurement metrics",
+      "url": "https://khalidaljasimee.github.io/atlas.html"
     }
   ],
   "edges": [
@@ -2231,6 +2237,11 @@
       "from": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m9",
       "predicate": "isBasedOn",
       "to": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+    },
+    {
+      "from": "https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m5",
+      "predicate": "isBasedOn",
+      "to": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
     }
   ]
 }

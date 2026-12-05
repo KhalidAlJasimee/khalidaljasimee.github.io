@@ -72,3 +72,6 @@
 - [Measurement quality JSON](https://khalidaljasimee.github.io/data/measurement-quality.json)
 - [Evidence CSV](https://khalidaljasimee.github.io/data/evidence.csv)
 - [Knowledge graph JSON-LD](https://khalidaljasimee.github.io/knowledge-graph.jsonld)
+
+- [Structured inference fields](https://khalidaljasimee.github.io/data/inference.json)
+- [PDF rights review](https://khalidaljasimee.github.io/data/rights-review.json)

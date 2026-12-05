@@ -2,8 +2,8 @@
 
 ## Completed in this release (subject to deployment verification)
 - Initiative landing page; Arabic companion; preserve 50 prior indexable pages and Google verification file.
-- Evidence atlas reuses 60 findings; adds 29 selected construct measurement rows and 3 model rows; CSV exports and filters.
-- Knowledge graph with 169 nodes, 243 relationships, JSON-LD/Turtle and interactive publication-centered browser.
+- Evidence atlas reuses 60 findings; adds 30 selected construct measurement rows and 5 model rows; CSV exports and filters.
+- Knowledge graph with 170 nodes, 244 relationships, JSON-LD/Turtle and interactive publication-centered browser.
 - 7 grouped methodology guides, resource catalogue, templates, identity, outreach and rights-first deposit draft.
 - Citation observatory: user-triggered Crossref lookup; no fabricated counts or cross-database sums.
 - Educational tools: see tools.html and tests; not validated diagnostic instruments.
@@ -19,3 +19,5 @@
 
 ## Resume
 Read research.json, publications.json, research-evidence.json, research-topics.json, data/measurement-quality.json and DATA-DICTIONARY.md first. Preserve stable URLs. Run audit script, review Git diff, update source records and related pages together. Maintain sitemap and llms resources. Record any new checks with date and source.
+
+Supplemental update: 34 inference rows linked to existing findings; preliminary license review of all eight PDFs (four CC BY 4.0 notices). Add verified rights decisions and exact missing hypothesis numbers after coauthor review. CI script checks internal files; external performance and network tests remain separate.

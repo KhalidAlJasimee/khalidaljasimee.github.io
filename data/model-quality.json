@@ -35,6 +35,30 @@
       "page": "article p. 10; PDF p. 11",
       "source_url": "https://doi.org/10.1080/14783363.2024.2332897",
       "notes": "As printed. Q-square is not a causal effect. Model-wide SRMR 0.085; NFI 0.828."
+    },
+    {
+      "id": "ict-model-1",
+      "publication_id": "ict-industrial-performance-2026",
+      "construct": "Managerial performance",
+      "r2": 0.655,
+      "adjusted_r2": null,
+      "q2": 0.537,
+      "table": "4",
+      "page": "printed p. 13",
+      "source_url": "https://doi.org/10.1108/BPMJ-06-2025-0912",
+      "notes": "Q²predict, not necessarily comparable to other Q² definitions. Estimated model SRMR 0.056; NFI 0.859."
+    },
+    {
+      "id": "goal-model-1",
+      "publication_id": "public-budgeting-2026",
+      "construct": "Employee performance",
+      "r2": 0.724,
+      "adjusted_r2": null,
+      "q2": 0.652,
+      "table": "section 4.1.2",
+      "page": "PDF p. 8",
+      "source_url": "https://doi.org/10.1016/j.ssaho.2026.102886",
+      "notes": "Reported in text, not independently recomputed."
     }
   ],
   "scope": "Selected reported structural model metrics, not independently computed."

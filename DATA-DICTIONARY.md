@@ -13,3 +13,6 @@ Node ids are local persistent URIs unless a DOI or ORCID is known. Publication-s
 
 ## Usage
 Original articles must be cited. Publicly accessible does not imply a blanket open license. Templates and calculator code are provided for review and educational use; redistribution license pending explicit rights approval. CSV text starting with formula-like characters is prefixed with an apostrophe to reduce spreadsheet injection risk.
+
+## Inference supplement
+`data/inference.json` joins to findings by evidence_id. `reported_sd_or_se` preserves the table label's numerical dispersion (SD or SE; check table); t_statistic, ci_lower, ci_upper and ci_level are printed quantities, not computed. Decision labels are source-based or explicitly describe a significant path. These rows supplement, not multiply, finding records. `data/rights-review.json` records PDF copyright notices, not legal clearance.

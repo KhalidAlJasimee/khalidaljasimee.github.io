@@ -1,0 +1,69 @@
+{
+  "scope": "Source-PDF copyright notices, not legal clearance or external deposit.",
+  "records": [
+    {
+      "publication_id": "public-budgeting-2026",
+      "license": "CC BY 4.0",
+      "locator": "PDF first page explicitly states CC BY 4.0",
+      "recommendation": "Published version appears eligible with attribution, link to license, indication of changes and any third-party restrictions.",
+      "verified": "PDF notice only; external current deposit policy not yet confirmed",
+      "deposit_status": "not deposited"
+    },
+    {
+      "publication_id": "financial-inclusion-2026",
+      "license": "Exclusive license to Springer Nature",
+      "locator": "Printed p. 171 states exclusive license",
+      "recommendation": "Do not redistribute the published chapter without permission; verify author accepted manuscript policy and embargo.",
+      "verified": "PDF notice only; external current deposit policy not yet confirmed",
+      "deposit_status": "not deposited"
+    },
+    {
+      "publication_id": "ict-industrial-performance-2026",
+      "license": "CC BY 4.0",
+      "locator": "Printed p. 1 explicitly states CC BY 4.0",
+      "recommendation": "Published version appears eligible subject to attribution, license and third-party rights.",
+      "verified": "PDF notice only; external current deposit policy not yet confirmed",
+      "deposit_status": "not deposited"
+    },
+    {
+      "publication_id": "ai-accounting-2025",
+      "license": "CC BY 4.0",
+      "locator": "Printed p. 98 explicitly states CC BY 4.0",
+      "recommendation": "Published version appears eligible subject to attribution, license and third-party rights.",
+      "verified": "PDF notice only; external current deposit policy not yet confirmed",
+      "deposit_status": "not deposited"
+    },
+    {
+      "publication_id": "organizational-culture-2025",
+      "license": "CC BY 4.0",
+      "locator": "PDF first page copyright and CC BY notice",
+      "recommendation": "Published version appears eligible subject to attribution, license and third-party rights.",
+      "verified": "PDF notice only; external current deposit policy not yet confirmed",
+      "deposit_status": "not deposited"
+    },
+    {
+      "publication_id": "task-uncertainty-2024",
+      "license": "Publisher copyright notice; no CC license verified",
+      "locator": "PDF article first page © 2024 Informa UK Limited",
+      "recommendation": "Verify author agreement and accepted manuscript policy; no published version redistribution assumed.",
+      "verified": "PDF notice only; external current deposit policy not yet confirmed",
+      "deposit_status": "not deposited"
+    },
+    {
+      "publication_id": "balanced-scorecard-2019",
+      "license": "Publisher copyright notice; license unresolved",
+      "locator": "Printed p. 349 copyright notice",
+      "recommendation": "Verify publisher permission or allowed version.",
+      "verified": "PDF notice only; external current deposit policy not yet confirmed",
+      "deposit_status": "not deposited"
+    },
+    {
+      "publication_id": "abc-pricing-2019",
+      "license": "Publisher copyright notice; license unresolved",
+      "locator": "Printed p. 400 copyright notice",
+      "recommendation": "Verify publisher permission or allowed version.",
+      "verified": "PDF notice only; external current deposit policy not yet confirmed",
+      "deposit_status": "not deposited"
+    }
+  ]
+}

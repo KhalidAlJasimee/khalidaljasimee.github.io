@@ -192,7 +192,7 @@
       "composite_reliability": 0.939,
       "ave": 0.793,
       "table": "1",
-      "page": "PDF p. 10 (Table 1)",
+      "page": "PDF p. 9; Table 1",
       "source_url": "https://doi.org/10.3390/jrfm18030147",
       "notes": "Reported table values, not recomputed from respondent data."
     },
@@ -205,7 +205,7 @@
       "composite_reliability": 0.921,
       "ave": 0.796,
       "table": "1",
-      "page": "PDF p. 10 (Table 1)",
+      "page": "PDF p. 9; Table 1",
       "source_url": "https://doi.org/10.3390/jrfm18030147",
       "notes": "Reported table values, not recomputed from respondent data."
     },
@@ -218,7 +218,7 @@
       "composite_reliability": 0.952,
       "ave": 0.833,
       "table": "1",
-      "page": "PDF p. 10 (Table 1)",
+      "page": "PDF p. 9; Table 1",
       "source_url": "https://doi.org/10.3390/jrfm18030147",
       "notes": "Reported table values, not recomputed from respondent data."
     },
@@ -231,7 +231,7 @@
       "composite_reliability": 0.968,
       "ave": 0.812,
       "table": "1",
-      "page": "PDF p. 10 (Table 1)",
+      "page": "PDF p. 9; Table 1",
       "source_url": "https://doi.org/10.3390/jrfm18030147",
       "notes": "Reported table values, not recomputed from respondent data."
     },
@@ -244,7 +244,7 @@
       "composite_reliability": 0.931,
       "ave": 0.729,
       "table": "1",
-      "page": "PDF p. 10 (Table 1)",
+      "page": "PDF p. 9; Table 1",
       "source_url": "https://doi.org/10.3390/jrfm18030147",
       "notes": "Reported table values, not recomputed from respondent data."
     },
@@ -257,7 +257,7 @@
       "composite_reliability": null,
       "ave": 0.888,
       "table": "1",
-      "page": "PDF p. 10 (Table 1)",
+      "page": "PDF p. 9; Table 1",
       "source_url": "https://doi.org/10.3390/jrfm18030147",
       "notes": "Rho-C printed as 0.96O; not normalized to a numerical value."
     },
@@ -377,6 +377,19 @@
       "page": "PDF p. 8 (Table 2)",
       "source_url": "https://doi.org/10.1016/j.ssaho.2026.102886",
       "notes": "Reported table values, not recomputed from respondent data."
+    },
+    {
+      "id": "task-uncertainty-2024-m5",
+      "publication_id": "task-uncertainty-2024",
+      "construct": "Task uncertainty",
+      "alpha": 0.859,
+      "rho_a": 1.068,
+      "composite_reliability": 0.897,
+      "ave": 0.745,
+      "table": "1",
+      "page": "article p. 9; PDF p. 10",
+      "source_url": "https://doi.org/10.1080/14783363.2024.2332897",
+      "notes": "rho-A > 1 is printed and anomalous; verify original model output. Not a corrected value."
     }
   ]
 }

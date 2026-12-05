@@ -2310,6 +2310,19 @@
           "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
         }
       ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m5",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Task uncertainty — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
     }
   ]
 }
