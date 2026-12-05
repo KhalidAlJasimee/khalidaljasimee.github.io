@@ -51,3 +51,9 @@
 - [references.ris](https://khalidaljasimee.github.io/references.ris)
 - [llms-full.txt](https://khalidaljasimee.github.io/llms-full.txt)
 - [sitemap.xml](https://khalidaljasimee.github.io/sitemap.xml)
+
+## Research support
+- [Academic and AI discovery guide](https://khalidaljasimee.github.io/discovery.html): Platform-specific routes and verification boundaries.
+- [Comparing evidence across the eight studies](https://khalidaljasimee.github.io/evidence-comparison.html): A guide to comparability and interpretation.
+- [Practical implications and safeguards](https://khalidaljasimee.github.io/practical-implications.html): Evidence-informed actions to evaluate in practice.
+- [Research agenda and replication priorities](https://khalidaljasimee.github.io/research-agenda.html): Research questions and designs motivated by the collection.

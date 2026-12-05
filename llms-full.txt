@@ -344,3 +344,8 @@ How can indirect associations vary with contextual conditions?
 Mediation describes a proposed indirect pathway; moderation makes a path conditional on another variable. Moderated mediation evaluates variation in the indirect relationship. Causal interpretations require stronger design assumptions than a cross-sectional model.
 The slack study reports negative moderated indirect coefficients for task uncertainty. The industrial performance study reports positive coefficients for ICT. Different outcomes and contexts mean they are not contradictory or directly comparable.
 Future work: Report conditional estimates, intervals and a moderated-mediation index on a declared scale; avoid using inconsistent high-uncertainty rows in the slack paper.
+## Research support
+- [Academic and AI discovery guide](https://khalidaljasimee.github.io/discovery.html): Platform-specific routes and verification boundaries.
+- [Comparing evidence across the eight studies](https://khalidaljasimee.github.io/evidence-comparison.html): A guide to comparability and interpretation.
+- [Practical implications and safeguards](https://khalidaljasimee.github.io/practical-implications.html): Evidence-informed actions to evaluate in practice.
+- [Research agenda and replication priorities](https://khalidaljasimee.github.io/research-agenda.html): Research questions and designs motivated by the collection.

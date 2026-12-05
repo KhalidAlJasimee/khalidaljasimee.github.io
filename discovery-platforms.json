@@ -1,0 +1,192 @@
+{
+  "checked": "2026-12-06",
+  "scope": "Discovery routes, not verified platform inclusion",
+  "platforms": [
+    {
+      "platform": "ChatGPT Search",
+      "route": "Web discovery",
+      "status": "OAI-SearchBot is allowed; web retrieval and citations are not guaranteed.",
+      "url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "platform": "Claude",
+      "route": "Web discovery",
+      "status": "Claude-SearchBot is allowed; this does not verify retrieval in Claude.",
+      "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+    },
+    {
+      "platform": "Google Gemini",
+      "route": "Google ecosystem",
+      "status": "Google-Extended and Google Search have distinct controls; no Gemini citation verified.",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers"
+    },
+    {
+      "platform": "Google AI Overviews",
+      "route": "Search eligibility",
+      "status": "Ordinary Search indexing and snippet eligibility are relevant; no special AI schema is required.",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features"
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "route": "Bing ecosystem",
+      "status": "Bing sitemap already submitted by owner. AI Performance reporting is an owner-side verification route, not accessible here.",
+      "url": "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/"
+    },
+    {
+      "platform": "Perplexity AI",
+      "route": "Web discovery",
+      "status": "PerplexityBot allowed. No direct answer verification.",
+      "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+    },
+    {
+      "platform": "Grok",
+      "route": "Web search",
+      "status": "Web search capability does not establish a site-specific inclusion route; not tested.",
+      "url": "https://x.ai/"
+    },
+    {
+      "platform": "DeepSeek",
+      "route": "Search/fetch",
+      "status": "Search capability does not establish an independent public submission route; not tested.",
+      "url": "https://www.deepseek.com/"
+    },
+    {
+      "platform": "Meta AI",
+      "route": "Unconfirmed route",
+      "status": "No site-specific inclusion mechanism verified; no claim of registration.",
+      "url": "https://www.meta.ai/"
+    },
+    {
+      "platform": "Mistral Le Chat",
+      "route": "Web search",
+      "status": "Web search is distinct from verified indexing; no answer tested.",
+      "url": "https://mistral.ai/"
+    },
+    {
+      "platform": "Elicit",
+      "route": "Scholarly corpus",
+      "status": "Discover original publication records by DOI; no direct registration of companion pages.",
+      "url": "https://support.elicit.com/en/articles/14758040-elicit-s-source-for-papers"
+    },
+    {
+      "platform": "Consensus",
+      "route": "Scholarly corpus",
+      "status": "Use original scholarly records; no direct site inclusion verified.",
+      "url": "https://consensus.app/"
+    },
+    {
+      "platform": "Semantic Scholar",
+      "route": "Scholarly corpus",
+      "status": "Original DOI and publisher records matter; no hub ingestion verified.",
+      "url": "https://www.semanticscholar.org/"
+    },
+    {
+      "platform": "ResearchRabbit",
+      "route": "Citation graph",
+      "status": "Search original paper records and related works; no hub registration verified.",
+      "url": "https://www.researchrabbit.ai/"
+    },
+    {
+      "platform": "Connected Papers",
+      "route": "Citation graph",
+      "status": "Use original paper identifiers; no direct crawl of hub verified.",
+      "url": "https://www.connectedpapers.com/"
+    },
+    {
+      "platform": "Scite",
+      "route": "Citation context",
+      "status": "Use original DOI and published citing sources; no hub citation record verified.",
+      "url": "https://scite.ai/"
+    },
+    {
+      "platform": "Google Scholar",
+      "route": "Scholarly index",
+      "status": "Public author profile identified; companion summaries are not original articles. Follow inclusion guidelines.",
+      "url": "https://scholar.google.com/intl/en/scholar/inclusion.html"
+    },
+    {
+      "platform": "Scopus",
+      "route": "Bibliographic index",
+      "status": "Author ID 57207939527; publisher coverage and author correction procedures govern records.",
+      "url": "https://www.scopus.com/authid/detail.uri?authorId=57207939527"
+    },
+    {
+      "platform": "Web of Science",
+      "route": "Bibliographic index",
+      "status": "Researcher profile AFV-9209-2022 identified from university profile; no new record submitted.",
+      "url": "https://www.webofscience.com/wos/author/record/AFV-9209-2022"
+    },
+    {
+      "platform": "Crossref",
+      "route": "DOI registry",
+      "status": "Six existing DOIs checked. Metadata deposits and corrections are managed by registrants; do not mint duplicate article DOIs.",
+      "url": "https://www.crossref.org/"
+    },
+    {
+      "platform": "OpenAlex",
+      "route": "Scholarly graph",
+      "status": "Check original DOI records; no author ID asserted without verification.",
+      "url": "https://openalex.org/"
+    },
+    {
+      "platform": "ORCID",
+      "route": "Researcher identifier",
+      "status": "Existing ORCID linked; edits require account authority.",
+      "url": "https://orcid.org/0000-0002-4425-5035"
+    },
+    {
+      "platform": "ResearchGate",
+      "route": "Researcher network",
+      "status": "Public profile found; no uploads or account edits performed.",
+      "url": "https://www.researchgate.net/"
+    },
+    {
+      "platform": "Academia.edu",
+      "route": "Researcher network",
+      "status": "An existing public record was found; no account changes.",
+      "url": "https://www.academia.edu/"
+    },
+    {
+      "platform": "Zenodo",
+      "route": "Repository",
+      "status": "Only rights-cleared distinct materials may be deposited; a DOI for a companion must not masquerade as the original DOI.",
+      "url": "https://zenodo.org/"
+    },
+    {
+      "platform": "SSRN",
+      "route": "Repository",
+      "status": "Deposit only an authorized manuscript/version; no submission performed.",
+      "url": "https://www.ssrn.com/"
+    },
+    {
+      "platform": "CORE",
+      "route": "Repository aggregator",
+      "status": "A static GitHub Pages site is not automatically an eligible harvesting endpoint; institutional deposit may help.",
+      "url": "https://core.ac.uk/"
+    },
+    {
+      "platform": "BASE",
+      "route": "Repository aggregator",
+      "status": "Investigate institutional OAI-PMH repository routes; no registration performed.",
+      "url": "https://www.base-search.net/"
+    },
+    {
+      "platform": "Dimensions",
+      "route": "Bibliographic index",
+      "status": "Discover publisher DOI records; no new coverage verified.",
+      "url": "https://www.dimensions.ai/"
+    },
+    {
+      "platform": "RePEc",
+      "route": "Economics bibliography",
+      "status": "Existing record for organizational culture article found; no new archive submission.",
+      "url": "https://ideas.repec.org/"
+    },
+    {
+      "platform": "SciProfiles",
+      "route": "Researcher network",
+      "status": "Existing profile 2998878 linked; no account edit performed.",
+      "url": "https://sciprofiles.com/profile/2998878"
+    }
+  ]
+}
