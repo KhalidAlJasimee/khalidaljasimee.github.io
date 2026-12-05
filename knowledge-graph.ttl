@@ -1,0 +1,414 @@
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+<https://orcid.org/0000-0002-4425-5035> a <https://schema.org/Person> ; schema:name "Khalid Hasan Al Jasimee" .
+<https://khalidaljasimee.github.io/#university-al-qadisiyah> a <https://schema.org/Organization> ; schema:name "University of Al-Qadisiyah" .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> a <https://schema.org/ScholarlyArticle> ; schema:name "Goal-setting meets public budgeting: How budget characteristics drive institutional development, a symmetric–asymmetric hybrid approach (PLS-SEM, fsQCA) with MCDM analysis" .
+<https://khalidaljasimee.github.io/#venue-Social%20Sciences%20%26%20Humanities%20Open> a <https://schema.org/Periodical> ; schema:name "Social Sciences & Humanities Open" .
+<https://khalidaljasimee.github.io/#author-public-budgeting-2026-1> a <https://schema.org/Person> ; schema:name "Mushtaq Yousif Alhasnawi" .
+<https://khalidaljasimee.github.io/#author-public-budgeting-2026-2> a <https://schema.org/Person> ; schema:name "Mohammed Salah" .
+<https://khalidaljasimee.github.io/#author-public-budgeting-2026-4> a <https://schema.org/Person> ; schema:name "Amira Al Balghouni" .
+<https://khalidaljasimee.github.io/#author-public-budgeting-2026-5> a <https://schema.org/Person> ; schema:name "Sajead Mowafaq Alshdaifat" .
+<https://khalidaljasimee.github.io/#author-public-budgeting-2026-6> a <https://schema.org/Person> ; schema:name "Yousif Raad Muhsen" .
+<https://khalidaljasimee.github.io/#author-public-budgeting-2026-7> a <https://schema.org/Person> ; schema:name "Alhamzah Alnoor" .
+<https://doi.org/10.1016/j.ssaho.2026.102886> a <https://schema.org/PropertyValue> ; schema:name "10.1016/j.ssaho.2026.102886" .
+<https://khalidaljasimee.github.io/#method-public-budgeting-2026> a <https://schema.org/DefinedTerm> ; schema:name "Survey of 304 managers in Iraqi state-owned companies; Goal Setting Theory; PLS-SEM, fsQCA and MCDM." .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> a <https://schema.org/Chapter> ; schema:name "Mapping Two Decades of Financial Inclusion Research: A Bibliometric Review Based on the ABDC-Ranked Journals" .
+<https://khalidaljasimee.github.io/#venue-Beyond%20Intelligent%20Systems%3A%20Navigating%20the%20Power%20of%20the%20Agentic%20Artificial%20Intelligence%20for%20Driving%20Innovation%20(Lecture%20Notes%20in%20Networks%20and%20Systems)> a <https://schema.org/Book> ; schema:name "Beyond Intelligent Systems: Navigating the Power of the Agentic Artificial Intelligence for Driving Innovation (Lecture Notes in Networks and Systems)" .
+<https://khalidaljasimee.github.io/#author-financial-inclusion-2026-2> a <https://schema.org/Person> ; schema:name "Muthana Faaeq Almasoodi" .
+<https://khalidaljasimee.github.io/#author-financial-inclusion-2026-3> a <https://schema.org/Person> ; schema:name "Mushtaq Yousif Alhasnawi" .
+<https://khalidaljasimee.github.io/#author-financial-inclusion-2026-4> a <https://schema.org/Person> ; schema:name "Saleh Al Sinawi" .
+<https://khalidaljasimee.github.io/#author-financial-inclusion-2026-5> a <https://schema.org/Person> ; schema:name "Ahmed Abbas Jasim Al-Hchaimi" .
+<https://khalidaljasimee.github.io/#author-financial-inclusion-2026-6> a <https://schema.org/Person> ; schema:name "Yousif Raad Muhsen" .
+<https://doi.org/10.1007/978-3-032-15806-2_11> a <https://schema.org/PropertyValue> ; schema:name "10.1007/978-3-032-15806-2_11" .
+<https://khalidaljasimee.github.io/#method-financial-inclusion-2026> a <https://schema.org/DefinedTerm> ; schema:name "Bibliometric analysis of 1,274 English-language documents in Scopus-indexed ABDC-ranked journals, 2006–2025; biblioMagika, Biblioshiny and VOSviewer. Search dated 25 August 2025." .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> a <https://schema.org/ScholarlyArticle> ; schema:name "Predicting the performance of industrial enterprises through ICT-enabled processes: the interplay of staff capacity and organizational commitment" .
+<https://khalidaljasimee.github.io/#venue-Business%20Process%20Management%20Journal> a <https://schema.org/Periodical> ; schema:name "Business Process Management Journal" .
+<https://khalidaljasimee.github.io/#author-ict-industrial-performance-2026-1> a <https://schema.org/Person> ; schema:name "Francisco Javier Blanco-Encomienda" .
+<https://doi.org/10.1108/BPMJ-06-2025-0912> a <https://schema.org/PropertyValue> ; schema:name "10.1108/BPMJ-06-2025-0912" .
+<https://khalidaljasimee.github.io/#method-ict-industrial-performance-2026> a <https://schema.org/DefinedTerm> ; schema:name "Cross-sectional survey of 1,040 finance-department personnel in Iraqi industrial enterprises; PLS-SEM and artificial neural network (ANN)." .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> a <https://schema.org/ScholarlyArticle> ; schema:name "Identifying NCA for Artificial Intelligence in Accounting and Auditing: Evidence from TAM and TPB Models" .
+<https://khalidaljasimee.github.io/#venue-Economic%20Computation%20and%20Economic%20Cybernetics%20Studies%20and%20Research> a <https://schema.org/Periodical> ; schema:name "Economic Computation and Economic Cybernetics Studies and Research" .
+<https://khalidaljasimee.github.io/#author-ai-accounting-2025-2> a <https://schema.org/Person> ; schema:name "Hasan Talib Hashim" .
+<https://khalidaljasimee.github.io/#author-ai-accounting-2025-3> a <https://schema.org/Person> ; schema:name "Areej Hijazin" .
+<https://doi.org/10.24818/18423264/59.4.25.06> a <https://schema.org/PropertyValue> ; schema:name "10.24818/18423264/59.4.25.06" .
+<https://khalidaljasimee.github.io/#method-ai-accounting-2025> a <https://schema.org/DefinedTerm> ; schema:name "Survey of accounting and auditing students in Spanish universities; PLS-SEM and necessary condition analysis. Methods report 571 valid responses." .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> a <https://schema.org/ScholarlyArticle> ; schema:name "The Role of Organizational Culture in Digital Transformation and Modern Accounting Practices Among Jordanian SMEs" .
+<https://khalidaljasimee.github.io/#venue-Journal%20of%20Risk%20and%20Financial%20Management> a <https://schema.org/Periodical> ; schema:name "Journal of Risk and Financial Management" .
+<https://khalidaljasimee.github.io/#author-organizational-culture-2025-1> a <https://schema.org/Person> ; schema:name "Elina F. Hasan" .
+<https://khalidaljasimee.github.io/#author-organizational-culture-2025-2> a <https://schema.org/Person> ; schema:name "Mohammad Abdalkarim Alzuod" .
+<https://khalidaljasimee.github.io/#author-organizational-culture-2025-4> a <https://schema.org/Person> ; schema:name "Sajead Mowafaq Alshdaifat" .
+<https://khalidaljasimee.github.io/#author-organizational-culture-2025-5> a <https://schema.org/Person> ; schema:name "Areej Faeik Hijazin" .
+<https://khalidaljasimee.github.io/#author-organizational-culture-2025-6> a <https://schema.org/Person> ; schema:name "Laith T. Khrais" .
+<https://doi.org/10.3390/jrfm18030147> a <https://schema.org/PropertyValue> ; schema:name "10.3390/jrfm18030147" .
+<https://khalidaljasimee.github.io/#method-organizational-culture-2025> a <https://schema.org/DefinedTerm> ; schema:name "Quantitative survey of 480 employees in managerial roles in Jordanian SMEs; structural equation modelling." .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> a <https://schema.org/ScholarlyArticle> ; schema:name "Decoding task uncertainty: moderating effects on participative budgeting and budgetary slack dynamics" .
+<https://khalidaljasimee.github.io/#venue-Total%20Quality%20Management%20%26%20Business%20Excellence> a <https://schema.org/Periodical> ; schema:name "Total Quality Management & Business Excellence" .
+<https://khalidaljasimee.github.io/#author-task-uncertainty-2024-2> a <https://schema.org/Person> ; schema:name "Francisco Javier Blanco-Encomienda" .
+<https://doi.org/10.1080/14783363.2024.2332897> a <https://schema.org/PropertyValue> ; schema:name "10.1080/14783363.2024.2332897" .
+<https://khalidaljasimee.github.io/#method-task-uncertainty-2024> a <https://schema.org/DefinedTerm> ; schema:name "Survey of 248 valid respondents in Iraqi chemical industry units; PLS-SEM and conditional process modelling." .
+<https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> a <https://schema.org/ScholarlyArticle> ; schema:name "The Role of Balanced Scorecard to Raise the Financial Performance of SME’s Supply Chain" .
+<https://khalidaljasimee.github.io/#venue-International%20Journal%20of%20Supply%20Chain%20Management> a <https://schema.org/Periodical> ; schema:name "International Journal of Supply Chain Management" .
+<https://khalidaljasimee.github.io/#author-balanced-scorecard-2019-2> a <https://schema.org/Person> ; schema:name "Ghaith Hakim Malik" .
+<https://khalidaljasimee.github.io/#author-balanced-scorecard-2019-3> a <https://schema.org/Person> ; schema:name "Hasan Talib Hashim" .
+<https://khalidaljasimee.github.io/#method-balanced-scorecard-2019> a <https://schema.org/DefinedTerm> ; schema:name "Applied correlational questionnaire study, stratified sample of 286 from population of 1,122; Pearson correlations and regression." .
+<https://khalidaljasimee.github.io/abc-pricing-2019.html#publication> a <https://schema.org/ScholarlyArticle> ; schema:name "Investigating the Effect of Using Activity Based Costing (ABC) on Captive Product Pricing System in Internet Supply Chain Services" .
+<https://khalidaljasimee.github.io/#author-abc-pricing-2019-1> a <https://schema.org/Person> ; schema:name "Ghaith Hakim Malik" .
+<https://khalidaljasimee.github.io/#author-abc-pricing-2019-3> a <https://schema.org/Person> ; schema:name "Gnan Abed Kachi Alhasan" .
+<https://khalidaljasimee.github.io/#method-abc-pricing-2019> a <https://schema.org/DefinedTerm> ; schema:name "Descriptive library-based review; no original survey or experimental effect estimate reported." .
+<https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Participative budgeting" .
+<https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Budgetary slack" .
+<https://khalidaljasimee.github.io/topics/task-uncertainty.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Task uncertainty" .
+<https://khalidaljasimee.github.io/topics/public-budgeting.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Public budgeting and institutional performance" .
+<https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Goal-setting theory and budget characteristics" .
+<https://khalidaljasimee.github.io/topics/psychological-empowerment.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Psychological empowerment" .
+<https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Financial inclusion research landscape" .
+<https://khalidaljasimee.github.io/topics/digital-finance.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Digital finance and fintech" .
+<https://khalidaljasimee.github.io/topics/financial-literacy.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Financial literacy and inclusion" .
+<https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Artificial intelligence in accounting and auditing education" .
+<https://khalidaljasimee.github.io/topics/tam-tpb.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Technology Acceptance Model and Theory of Planned Behavior" .
+<https://khalidaljasimee.github.io/topics/organizational-culture.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Organizational culture and accounting digitalization" .
+<https://khalidaljasimee.github.io/topics/digital-transformation.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Digital transformation and modern accounting practices" .
+<https://khalidaljasimee.github.io/topics/accounting-information-quality.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Accounting information quality" .
+<https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "ICT and industrial managerial performance" .
+<https://khalidaljasimee.github.io/topics/staff-capacity.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Staff capacity" .
+<https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Organizational commitment" .
+<https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Balanced scorecard in SME supply chains" .
+<https://khalidaljasimee.github.io/topics/activity-based-costing.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Activity-based costing and captive pricing" .
+<https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Management accounting in supply chains" .
+<https://khalidaljasimee.github.io/topics/pls-sem.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Partial least squares structural equation modelling (PLS-SEM)" .
+<https://khalidaljasimee.github.io/topics/fsqca.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Fuzzy-set qualitative comparative analysis (fsQCA)" .
+<https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Necessary condition analysis (NCA)" .
+<https://khalidaljasimee.github.io/topics/bibliometric-analysis.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Bibliometric analysis and science mapping" .
+<https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept> a <http://www.w3.org/2004/02/skos/core#Concept> ; schema:name "Moderated mediation analysis" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-01> a <https://schema.org/CreativeWork> ; schema:name "Budget participation → employee performance" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-02> a <https://schema.org/CreativeWork> ; schema:name "Budget goal clarity → employee performance" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-03> a <https://schema.org/CreativeWork> ; schema:name "Budget goal commitment → employee performance" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-04> a <https://schema.org/CreativeWork> ; schema:name "Budget goal difficulty → employee performance" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-05> a <https://schema.org/CreativeWork> ; schema:name "Empowerment × goal difficulty → employee performance" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-06> a <https://schema.org/CreativeWork> ; schema:name "Goal commitment" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-07> a <https://schema.org/CreativeWork> ; schema:name "Goal difficulty" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-08> a <https://schema.org/CreativeWork> ; schema:name "Budget participation" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-09> a <https://schema.org/CreativeWork> ; schema:name "Goal clarity" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-10> a <https://schema.org/CreativeWork> ; schema:name "Configuration 1" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-11> a <https://schema.org/CreativeWork> ; schema:name "Configuration 2" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-12> a <https://schema.org/CreativeWork> ; schema:name "Configuration 3" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-13> a <https://schema.org/CreativeWork> ; schema:name "Configuration 4" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-14> a <https://schema.org/CreativeWork> ; schema:name "Overall solution" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-15> a <https://schema.org/CreativeWork> ; schema:name "Budget goal commitment" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-16> a <https://schema.org/CreativeWork> ; schema:name "Budget participation" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-17> a <https://schema.org/CreativeWork> ; schema:name "Goal clarity" .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-18> a <https://schema.org/CreativeWork> ; schema:name "Goal difficulty" .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-01> a <https://schema.org/CreativeWork> ; schema:name "Final Scopus/ABDC corpus" .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-02> a <https://schema.org/CreativeWork> ; schema:name "Publication sources" .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-03> a <https://schema.org/CreativeWork> ; schema:name "Keyword co-occurrence themes" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-01> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting → staff capacity" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-02> a <https://schema.org/CreativeWork> ; schema:name "Staff capacity → managerial performance" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-03> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting → organizational commitment" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-04> a <https://schema.org/CreativeWork> ; schema:name "Organizational commitment → managerial performance" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-05> a <https://schema.org/CreativeWork> ; schema:name "ICT → staff capacity" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-06> a <https://schema.org/CreativeWork> ; schema:name "ICT → organizational commitment" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-07> a <https://schema.org/CreativeWork> ; schema:name "ICT → managerial performance" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-08> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting → staff capacity → managerial performance" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-09> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting → organizational commitment → managerial performance" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-10> a <https://schema.org/CreativeWork> ; schema:name "Total indirect association" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-11> a <https://schema.org/CreativeWork> ; schema:name "ICT × participative budgeting → staff capacity → managerial performance" .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-12> a <https://schema.org/CreativeWork> ; schema:name "ICT × participative budgeting → organizational commitment → managerial performance" .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-01> a <https://schema.org/CreativeWork> ; schema:name "Attitude → technology adoption" .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-02> a <https://schema.org/CreativeWork> ; schema:name "Perceived ease of use → technology adoption" .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-03> a <https://schema.org/CreativeWork> ; schema:name "Perceived usefulness → technology adoption" .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-04> a <https://schema.org/CreativeWork> ; schema:name "Subjective norms → technology adoption" .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-05> a <https://schema.org/CreativeWork> ; schema:name "Perceived usefulness" .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-06> a <https://schema.org/CreativeWork> ; schema:name "Perceived ease of use" .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-07> a <https://schema.org/CreativeWork> ; schema:name "Attitude" .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-08> a <https://schema.org/CreativeWork> ; schema:name "Subjective norms" .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-01> a <https://schema.org/CreativeWork> ; schema:name "Digital transformation → digital accounting" .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-02> a <https://schema.org/CreativeWork> ; schema:name "Digital transformation → accounting information quality" .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-03> a <https://schema.org/CreativeWork> ; schema:name "Culture × transformation → digital accounting" .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-04> a <https://schema.org/CreativeWork> ; schema:name "Culture × transformation → information quality" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-01> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting → budgetary slack" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-02> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting → goal orientation" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-03> a <https://schema.org/CreativeWork> ; schema:name "Goal orientation → budgetary slack" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-04> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting → job-relevant information" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-05> a <https://schema.org/CreativeWork> ; schema:name "Job-relevant information → budgetary slack" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-06> a <https://schema.org/CreativeWork> ; schema:name "Task uncertainty → goal orientation" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-07> a <https://schema.org/CreativeWork> ; schema:name "Task uncertainty → job-relevant information" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-08> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting → goal orientation → slack" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-09> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting → job-relevant information → slack" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-10> a <https://schema.org/CreativeWork> ; schema:name "Task uncertainty × participation → goal orientation → slack" .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-11> a <https://schema.org/CreativeWork> ; schema:name "Task uncertainty × participation → job-relevant information → slack" .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-01> a <https://schema.org/CreativeWork> ; schema:name "Balanced scorecard ↔ value management" .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-02> a <https://schema.org/CreativeWork> ; schema:name "Balanced scorecard ↔ risk control" .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-03> a <https://schema.org/CreativeWork> ; schema:name "Balanced scorecard ↔ cost control" .
+<https://khalidaljasimee.github.io/evidence/abc-pricing-2019.html#abc-pricing-2019-01> a <https://schema.org/CreativeWork> ; schema:name "Activity-based costing and captive service pricing" .
+<https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m1> a <https://schema.org/CreativeWork> ; schema:name "Participative budget — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m2> a <https://schema.org/CreativeWork> ; schema:name "Budgetary slack — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m3> a <https://schema.org/CreativeWork> ; schema:name "Goal orientation — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m4> a <https://schema.org/CreativeWork> ; schema:name "Job-relevant information — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m1> a <https://schema.org/CreativeWork> ; schema:name "Participative budgeting — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m2> a <https://schema.org/CreativeWork> ; schema:name "Staff capacity — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m3> a <https://schema.org/CreativeWork> ; schema:name "Organizational commitment — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m4> a <https://schema.org/CreativeWork> ; schema:name "Information communication technology — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m5> a <https://schema.org/CreativeWork> ; schema:name "Managerial performance — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m1> a <https://schema.org/CreativeWork> ; schema:name "Perceived usefulness — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m2> a <https://schema.org/CreativeWork> ; schema:name "Perceived ease of use — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m3> a <https://schema.org/CreativeWork> ; schema:name "Attitude towards technology — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m4> a <https://schema.org/CreativeWork> ; schema:name "Subjective norms — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m5> a <https://schema.org/CreativeWork> ; schema:name "Technology adoption — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m1> a <https://schema.org/CreativeWork> ; schema:name "Digital transformation in accounting — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m2> a <https://schema.org/CreativeWork> ; schema:name "Employee skill level — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m3> a <https://schema.org/CreativeWork> ; schema:name "Organizational culture — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m4> a <https://schema.org/CreativeWork> ; schema:name "Process automation — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m5> a <https://schema.org/CreativeWork> ; schema:name "Quality of accounting information — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m6> a <https://schema.org/CreativeWork> ; schema:name "Technology invitation (printed label) — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m1> a <https://schema.org/CreativeWork> ; schema:name "Budget participation — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m2> a <https://schema.org/CreativeWork> ; schema:name "Budget goal clarity — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m3> a <https://schema.org/CreativeWork> ; schema:name "Budget goal commitment — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m4> a <https://schema.org/CreativeWork> ; schema:name "Budget goal difficulty — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m5> a <https://schema.org/CreativeWork> ; schema:name "Employee performance — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m6> a <https://schema.org/CreativeWork> ; schema:name "Meaning — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m7> a <https://schema.org/CreativeWork> ; schema:name "Competence — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m8> a <https://schema.org/CreativeWork> ; schema:name "Self-determination — measurement metrics" .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m9> a <https://schema.org/CreativeWork> ; schema:name "Impact — measurement metrics" .
+<https://orcid.org/0000-0002-4425-5035> <https://schema.org/affiliation> <https://khalidaljasimee.github.io/#university-al-qadisiyah> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/isPartOf> <https://khalidaljasimee.github.io/#venue-Social%20Sciences%20%26%20Humanities%20Open> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-public-budgeting-2026-1> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-public-budgeting-2026-2> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/author> <https://orcid.org/0000-0002-4425-5035> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-public-budgeting-2026-4> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-public-budgeting-2026-5> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-public-budgeting-2026-6> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-public-budgeting-2026-7> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/identifier> <https://doi.org/10.1016/j.ssaho.2026.102886> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/measurementTechnique> <https://khalidaljasimee.github.io/#method-public-budgeting-2026> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/isPartOf> <https://khalidaljasimee.github.io/#venue-Beyond%20Intelligent%20Systems%3A%20Navigating%20the%20Power%20of%20the%20Agentic%20Artificial%20Intelligence%20for%20Driving%20Innovation%20(Lecture%20Notes%20in%20Networks%20and%20Systems)> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/author> <https://orcid.org/0000-0002-4425-5035> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-financial-inclusion-2026-2> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-financial-inclusion-2026-3> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-financial-inclusion-2026-4> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-financial-inclusion-2026-5> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-financial-inclusion-2026-6> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/identifier> <https://doi.org/10.1007/978-3-032-15806-2_11> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/measurementTechnique> <https://khalidaljasimee.github.io/#method-financial-inclusion-2026> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/isPartOf> <https://khalidaljasimee.github.io/#venue-Business%20Process%20Management%20Journal> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-ict-industrial-performance-2026-1> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/author> <https://orcid.org/0000-0002-4425-5035> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/identifier> <https://doi.org/10.1108/BPMJ-06-2025-0912> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/measurementTechnique> <https://khalidaljasimee.github.io/#method-ict-industrial-performance-2026> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/isPartOf> <https://khalidaljasimee.github.io/#venue-Economic%20Computation%20and%20Economic%20Cybernetics%20Studies%20and%20Research> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/author> <https://orcid.org/0000-0002-4425-5035> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-ai-accounting-2025-2> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-ai-accounting-2025-3> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/identifier> <https://doi.org/10.24818/18423264/59.4.25.06> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/measurementTechnique> <https://khalidaljasimee.github.io/#method-ai-accounting-2025> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/isPartOf> <https://khalidaljasimee.github.io/#venue-Journal%20of%20Risk%20and%20Financial%20Management> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-organizational-culture-2025-1> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-organizational-culture-2025-2> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/author> <https://orcid.org/0000-0002-4425-5035> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-organizational-culture-2025-4> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-organizational-culture-2025-5> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-organizational-culture-2025-6> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/identifier> <https://doi.org/10.3390/jrfm18030147> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/measurementTechnique> <https://khalidaljasimee.github.io/#method-organizational-culture-2025> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/isPartOf> <https://khalidaljasimee.github.io/#venue-Total%20Quality%20Management%20%26%20Business%20Excellence> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/author> <https://orcid.org/0000-0002-4425-5035> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-task-uncertainty-2024-2> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/identifier> <https://doi.org/10.1080/14783363.2024.2332897> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/measurementTechnique> <https://khalidaljasimee.github.io/#method-task-uncertainty-2024> .
+<https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> <https://schema.org/isPartOf> <https://khalidaljasimee.github.io/#venue-International%20Journal%20of%20Supply%20Chain%20Management> .
+<https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> <https://schema.org/author> <https://orcid.org/0000-0002-4425-5035> .
+<https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-balanced-scorecard-2019-2> .
+<https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-balanced-scorecard-2019-3> .
+<https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> <https://schema.org/measurementTechnique> <https://khalidaljasimee.github.io/#method-balanced-scorecard-2019> .
+<https://khalidaljasimee.github.io/abc-pricing-2019.html#publication> <https://schema.org/isPartOf> <https://khalidaljasimee.github.io/#venue-International%20Journal%20of%20Supply%20Chain%20Management> .
+<https://khalidaljasimee.github.io/abc-pricing-2019.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-abc-pricing-2019-1> .
+<https://khalidaljasimee.github.io/abc-pricing-2019.html#publication> <https://schema.org/author> <https://orcid.org/0000-0002-4425-5035> .
+<https://khalidaljasimee.github.io/abc-pricing-2019.html#publication> <https://schema.org/author> <https://khalidaljasimee.github.io/#author-abc-pricing-2019-3> .
+<https://khalidaljasimee.github.io/abc-pricing-2019.html#publication> <https://schema.org/measurementTechnique> <https://khalidaljasimee.github.io/#method-abc-pricing-2019> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/task-uncertainty.html#concept> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/public-budgeting.html#concept> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/psychological-empowerment.html#concept> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/digital-finance.html#concept> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/financial-literacy.html#concept> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/tam-tpb.html#concept> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/organizational-culture.html#concept> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/digital-transformation.html#concept> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/accounting-information-quality.html#concept> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/staff-capacity.html#concept> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept> .
+<https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept> .
+<https://khalidaljasimee.github.io/abc-pricing-2019.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/activity-based-costing.html#concept> .
+<https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept> .
+<https://khalidaljasimee.github.io/abc-pricing-2019.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/pls-sem.html#concept> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/pls-sem.html#concept> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/pls-sem.html#concept> .
+<https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/pls-sem.html#concept> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/pls-sem.html#concept> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/fsqca.html#concept> .
+<https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> .
+<https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> .
+<https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/bibliometric-analysis.html#concept> .
+<https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept> .
+<https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-01> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/public-budgeting.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-02> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-02> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-03> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-03> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-04> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-04> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/public-budgeting.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-05> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-05> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/psychological-empowerment.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-06> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-06> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-07> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-07> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-08> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-09> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-10> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-10> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/fsqca.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-11> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-11> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/fsqca.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-12> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-12> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/fsqca.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-13> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-14> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-14> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/fsqca.html#concept> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-15> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-16> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-17> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-18> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-18> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-01> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept> .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/bibliometric-analysis.html#concept> .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-02> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-02> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept> .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-03> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-03> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept> .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-03> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/digital-finance.html#concept> .
+<https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-03> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/bibliometric-analysis.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-01> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/staff-capacity.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-02> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-02> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/staff-capacity.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-03> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-03> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-04> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-04> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-05> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-06> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-07> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-07> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-08> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-08> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-08> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/staff-capacity.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-09> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-09> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-10> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-11> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-11> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-11> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-12> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-12> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-12> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-01> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/tam-tpb.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-02> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-02> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-02> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/tam-tpb.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-03> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-03> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/tam-tpb.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-04> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-04> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-04> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/tam-tpb.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-05> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-05> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-06> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-06> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-07> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-07> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-08> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-08> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-01> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/digital-transformation.html#concept> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-02> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-02> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/digital-transformation.html#concept> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-02> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/accounting-information-quality.html#concept> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-03> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-03> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/organizational-culture.html#concept> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-04> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-04> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/organizational-culture.html#concept> .
+<https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-04> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/accounting-information-quality.html#concept> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-01> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-02> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-03> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-04> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-05> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-06> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-07> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-08> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-08> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-08> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-09> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-09> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-10> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-10> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/task-uncertainty.html#concept> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-10> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-11> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-11> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/task-uncertainty.html#concept> .
+<https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-11> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept> .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-01> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept> .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-02> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-02> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept> .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-03> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication> .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-03> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept> .
+<https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-03> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept> .
+<https://khalidaljasimee.github.io/evidence/abc-pricing-2019.html#abc-pricing-2019-01> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/abc-pricing-2019.html#publication> .
+<https://khalidaljasimee.github.io/evidence/abc-pricing-2019.html#abc-pricing-2019-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/activity-based-costing.html#concept> .
+<https://khalidaljasimee.github.io/evidence/abc-pricing-2019.html#abc-pricing-2019-01> <https://schema.org/about> <https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept> .
+<https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m1> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m2> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m3> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m4> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m1> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m2> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m3> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m4> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m5> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m1> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m2> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m3> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m4> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m5> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/ai-accounting-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m1> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m2> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m3> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m4> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m5> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m6> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/organizational-culture-2025.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m1> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m2> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m3> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m4> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m5> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m6> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m7> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m8> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .
+<https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m9> <https://schema.org/isBasedOn> <https://khalidaljasimee.github.io/public-budgeting-2026.html#publication> .

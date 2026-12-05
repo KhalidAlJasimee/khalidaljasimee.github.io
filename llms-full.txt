@@ -349,3 +349,18 @@ Future work: Report conditional estimates, intervals and a moderated-mediation i
 - [Comparing evidence across the eight studies](https://khalidaljasimee.github.io/evidence-comparison.html): A guide to comparability and interpretation.
 - [Practical implications and safeguards](https://khalidaljasimee.github.io/practical-implications.html): Evidence-informed actions to evaluate in practice.
 - [Research agenda and replication priorities](https://khalidaljasimee.github.io/research-agenda.html): Research questions and designs motivated by the collection.
+
+## AGRDI initiative resources
+- [Evidence Atlas](https://khalidaljasimee.github.io/atlas.html): Search selected reported findings and measurement diagnostics.
+- [Scientific Knowledge Graph](https://khalidaljasimee.github.io/knowledge-graph.html): Explore source-linked research relationships.
+- [Applied Research Methodology Hub](https://khalidaljasimee.github.io/methodology.html): Interpret models and assumptions.
+- [Open Research Resources Center](https://khalidaljasimee.github.io/resources.html): Download data and templates.
+- [Free Academic Research Tools](https://khalidaljasimee.github.io/tools.html): Educational calculators and research utilities.
+- [Research Encyclopedia](https://khalidaljasimee.github.io/encyclopedia.html): Browse the existing topical knowledge base.
+- [Academic identity](https://khalidaljasimee.github.io/identity.html): Author identifiers and publication links.
+- [Academic outreach](https://khalidaljasimee.github.io/outreach.html): Collaboration ideas and templates.
+- [Citation observatory](https://khalidaljasimee.github.io/impact.html): Source-specific citation lookup.
+- [Deposit preparation](https://khalidaljasimee.github.io/deposit.html): Rights-first external repository checklist.
+- [Measurement quality JSON](https://khalidaljasimee.github.io/data/measurement-quality.json)
+- [Evidence CSV](https://khalidaljasimee.github.io/data/evidence.csv)
+- [Knowledge graph JSON-LD](https://khalidaljasimee.github.io/knowledge-graph.jsonld)

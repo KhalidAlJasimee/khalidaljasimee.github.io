@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "id": "task-model-1",
+      "publication_id": "task-uncertainty-2024",
+      "construct": "Budgetary slack",
+      "r2": 0.58,
+      "adjusted_r2": 0.577,
+      "q2": 0.406,
+      "table": "3",
+      "page": "article p. 10; PDF p. 11",
+      "source_url": "https://doi.org/10.1080/14783363.2024.2332897",
+      "notes": "As printed. Q-square is not a causal effect. Model-wide SRMR 0.085; NFI 0.828."
+    },
+    {
+      "id": "task-model-2",
+      "publication_id": "task-uncertainty-2024",
+      "construct": "Goal orientation",
+      "r2": 0.412,
+      "adjusted_r2": 0.411,
+      "q2": 0.406,
+      "table": "3",
+      "page": "article p. 10; PDF p. 11",
+      "source_url": "https://doi.org/10.1080/14783363.2024.2332897",
+      "notes": "As printed. Q-square is not a causal effect. Model-wide SRMR 0.085; NFI 0.828."
+    },
+    {
+      "id": "task-model-3",
+      "publication_id": "task-uncertainty-2024",
+      "construct": "Job-relevant information",
+      "r2": 0.275,
+      "adjusted_r2": 0.273,
+      "q2": 0.267,
+      "table": "3",
+      "page": "article p. 10; PDF p. 11",
+      "source_url": "https://doi.org/10.1080/14783363.2024.2332897",
+      "notes": "As printed. Q-square is not a causal effect. Model-wide SRMR 0.085; NFI 0.828."
+    }
+  ],
+  "scope": "Selected reported structural model metrics, not independently computed."
+}

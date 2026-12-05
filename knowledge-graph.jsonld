@@ -1,0 +1,2315 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "https://orcid.org/0000-0002-4425-5035",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Khalid Hasan Al Jasimee",
+      "https://schema.org/url": {
+        "@id": "https://orcid.org/0000-0002-4425-5035"
+      },
+      "https://schema.org/affiliation": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#university-al-qadisiyah"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#university-al-qadisiyah",
+      "@type": "https://schema.org/Organization",
+      "https://schema.org/name": "University of Al-Qadisiyah"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication",
+      "@type": "https://schema.org/ScholarlyArticle",
+      "https://schema.org/name": "Goal-setting meets public budgeting: How budget characteristics drive institutional development, a symmetric–asymmetric hybrid approach (PLS-SEM, fsQCA) with MCDM analysis",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.1016/j.ssaho.2026.102886"
+      },
+      "https://schema.org/isPartOf": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#venue-Social%20Sciences%20%26%20Humanities%20Open"
+        }
+      ],
+      "https://schema.org/author": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-1"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-2"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-4425-5035"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-4"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-5"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-6"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-7"
+        }
+      ],
+      "https://schema.org/identifier": [
+        {
+          "@id": "https://doi.org/10.1016/j.ssaho.2026.102886"
+        }
+      ],
+      "https://schema.org/measurementTechnique": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#method-public-budgeting-2026"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/public-budgeting.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/psychological-empowerment.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/pls-sem.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/fsqca.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#venue-Social%20Sciences%20%26%20Humanities%20Open",
+      "@type": "https://schema.org/Periodical",
+      "https://schema.org/name": "Social Sciences & Humanities Open"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-1",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Mushtaq Yousif Alhasnawi"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-2",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Mohammed Salah"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-4",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Amira Al Balghouni"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-5",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Sajead Mowafaq Alshdaifat"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-6",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Yousif Raad Muhsen"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-public-budgeting-2026-7",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Alhamzah Alnoor"
+    },
+    {
+      "@id": "https://doi.org/10.1016/j.ssaho.2026.102886",
+      "@type": "https://schema.org/PropertyValue",
+      "https://schema.org/name": "10.1016/j.ssaho.2026.102886",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.1016/j.ssaho.2026.102886"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#method-public-budgeting-2026",
+      "@type": "https://schema.org/DefinedTerm",
+      "https://schema.org/name": "Survey of 304 managers in Iraqi state-owned companies; Goal Setting Theory; PLS-SEM, fsQCA and MCDM."
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication",
+      "@type": "https://schema.org/Chapter",
+      "https://schema.org/name": "Mapping Two Decades of Financial Inclusion Research: A Bibliometric Review Based on the ABDC-Ranked Journals",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.1007/978-3-032-15806-2_11"
+      },
+      "https://schema.org/isPartOf": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#venue-Beyond%20Intelligent%20Systems%3A%20Navigating%20the%20Power%20of%20the%20Agentic%20Artificial%20Intelligence%20for%20Driving%20Innovation%20(Lecture%20Notes%20in%20Networks%20and%20Systems)"
+        }
+      ],
+      "https://schema.org/author": [
+        {
+          "@id": "https://orcid.org/0000-0002-4425-5035"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-2"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-3"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-4"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-5"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-6"
+        }
+      ],
+      "https://schema.org/identifier": [
+        {
+          "@id": "https://doi.org/10.1007/978-3-032-15806-2_11"
+        }
+      ],
+      "https://schema.org/measurementTechnique": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#method-financial-inclusion-2026"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/digital-finance.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/financial-literacy.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/bibliometric-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#venue-Beyond%20Intelligent%20Systems%3A%20Navigating%20the%20Power%20of%20the%20Agentic%20Artificial%20Intelligence%20for%20Driving%20Innovation%20(Lecture%20Notes%20in%20Networks%20and%20Systems)",
+      "@type": "https://schema.org/Book",
+      "https://schema.org/name": "Beyond Intelligent Systems: Navigating the Power of the Agentic Artificial Intelligence for Driving Innovation (Lecture Notes in Networks and Systems)"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-2",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Muthana Faaeq Almasoodi"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-3",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Mushtaq Yousif Alhasnawi"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-4",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Saleh Al Sinawi"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-5",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Ahmed Abbas Jasim Al-Hchaimi"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-financial-inclusion-2026-6",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Yousif Raad Muhsen"
+    },
+    {
+      "@id": "https://doi.org/10.1007/978-3-032-15806-2_11",
+      "@type": "https://schema.org/PropertyValue",
+      "https://schema.org/name": "10.1007/978-3-032-15806-2_11",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.1007/978-3-032-15806-2_11"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#method-financial-inclusion-2026",
+      "@type": "https://schema.org/DefinedTerm",
+      "https://schema.org/name": "Bibliometric analysis of 1,274 English-language documents in Scopus-indexed ABDC-ranked journals, 2006–2025; biblioMagika, Biblioshiny and VOSviewer. Search dated 25 August 2025."
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication",
+      "@type": "https://schema.org/ScholarlyArticle",
+      "https://schema.org/name": "Predicting the performance of industrial enterprises through ICT-enabled processes: the interplay of staff capacity and organizational commitment",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.1108/BPMJ-06-2025-0912"
+      },
+      "https://schema.org/isPartOf": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#venue-Business%20Process%20Management%20Journal"
+        }
+      ],
+      "https://schema.org/author": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-ict-industrial-performance-2026-1"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-4425-5035"
+        }
+      ],
+      "https://schema.org/identifier": [
+        {
+          "@id": "https://doi.org/10.1108/BPMJ-06-2025-0912"
+        }
+      ],
+      "https://schema.org/measurementTechnique": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#method-ict-industrial-performance-2026"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/staff-capacity.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/pls-sem.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#venue-Business%20Process%20Management%20Journal",
+      "@type": "https://schema.org/Periodical",
+      "https://schema.org/name": "Business Process Management Journal"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-ict-industrial-performance-2026-1",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Francisco Javier Blanco-Encomienda"
+    },
+    {
+      "@id": "https://doi.org/10.1108/BPMJ-06-2025-0912",
+      "@type": "https://schema.org/PropertyValue",
+      "https://schema.org/name": "10.1108/BPMJ-06-2025-0912",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.1108/BPMJ-06-2025-0912"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#method-ict-industrial-performance-2026",
+      "@type": "https://schema.org/DefinedTerm",
+      "https://schema.org/name": "Cross-sectional survey of 1,040 finance-department personnel in Iraqi industrial enterprises; PLS-SEM and artificial neural network (ANN)."
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication",
+      "@type": "https://schema.org/ScholarlyArticle",
+      "https://schema.org/name": "Identifying NCA for Artificial Intelligence in Accounting and Auditing: Evidence from TAM and TPB Models",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.24818/18423264/59.4.25.06"
+      },
+      "https://schema.org/isPartOf": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#venue-Economic%20Computation%20and%20Economic%20Cybernetics%20Studies%20and%20Research"
+        }
+      ],
+      "https://schema.org/author": [
+        {
+          "@id": "https://orcid.org/0000-0002-4425-5035"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-ai-accounting-2025-2"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-ai-accounting-2025-3"
+        }
+      ],
+      "https://schema.org/identifier": [
+        {
+          "@id": "https://doi.org/10.24818/18423264/59.4.25.06"
+        }
+      ],
+      "https://schema.org/measurementTechnique": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#method-ai-accounting-2025"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/tam-tpb.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/pls-sem.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#venue-Economic%20Computation%20and%20Economic%20Cybernetics%20Studies%20and%20Research",
+      "@type": "https://schema.org/Periodical",
+      "https://schema.org/name": "Economic Computation and Economic Cybernetics Studies and Research"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-ai-accounting-2025-2",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Hasan Talib Hashim"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-ai-accounting-2025-3",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Areej Hijazin"
+    },
+    {
+      "@id": "https://doi.org/10.24818/18423264/59.4.25.06",
+      "@type": "https://schema.org/PropertyValue",
+      "https://schema.org/name": "10.24818/18423264/59.4.25.06",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.24818/18423264/59.4.25.06"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#method-ai-accounting-2025",
+      "@type": "https://schema.org/DefinedTerm",
+      "https://schema.org/name": "Survey of accounting and auditing students in Spanish universities; PLS-SEM and necessary condition analysis. Methods report 571 valid responses."
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication",
+      "@type": "https://schema.org/ScholarlyArticle",
+      "https://schema.org/name": "The Role of Organizational Culture in Digital Transformation and Modern Accounting Practices Among Jordanian SMEs",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.3390/jrfm18030147"
+      },
+      "https://schema.org/isPartOf": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#venue-Journal%20of%20Risk%20and%20Financial%20Management"
+        }
+      ],
+      "https://schema.org/author": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-1"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-2"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-4425-5035"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-4"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-5"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-6"
+        }
+      ],
+      "https://schema.org/identifier": [
+        {
+          "@id": "https://doi.org/10.3390/jrfm18030147"
+        }
+      ],
+      "https://schema.org/measurementTechnique": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#method-organizational-culture-2025"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/organizational-culture.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/digital-transformation.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/accounting-information-quality.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/pls-sem.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#venue-Journal%20of%20Risk%20and%20Financial%20Management",
+      "@type": "https://schema.org/Periodical",
+      "https://schema.org/name": "Journal of Risk and Financial Management"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-1",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Elina F. Hasan"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-2",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Mohammad Abdalkarim Alzuod"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-4",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Sajead Mowafaq Alshdaifat"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-5",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Areej Faeik Hijazin"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-organizational-culture-2025-6",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Laith T. Khrais"
+    },
+    {
+      "@id": "https://doi.org/10.3390/jrfm18030147",
+      "@type": "https://schema.org/PropertyValue",
+      "https://schema.org/name": "10.3390/jrfm18030147",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.3390/jrfm18030147"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#method-organizational-culture-2025",
+      "@type": "https://schema.org/DefinedTerm",
+      "https://schema.org/name": "Quantitative survey of 480 employees in managerial roles in Jordanian SMEs; structural equation modelling."
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication",
+      "@type": "https://schema.org/ScholarlyArticle",
+      "https://schema.org/name": "Decoding task uncertainty: moderating effects on participative budgeting and budgetary slack dynamics",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.1080/14783363.2024.2332897"
+      },
+      "https://schema.org/isPartOf": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#venue-Total%20Quality%20Management%20%26%20Business%20Excellence"
+        }
+      ],
+      "https://schema.org/author": [
+        {
+          "@id": "https://orcid.org/0000-0002-4425-5035"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-task-uncertainty-2024-2"
+        }
+      ],
+      "https://schema.org/identifier": [
+        {
+          "@id": "https://doi.org/10.1080/14783363.2024.2332897"
+        }
+      ],
+      "https://schema.org/measurementTechnique": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#method-task-uncertainty-2024"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/task-uncertainty.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/pls-sem.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#venue-Total%20Quality%20Management%20%26%20Business%20Excellence",
+      "@type": "https://schema.org/Periodical",
+      "https://schema.org/name": "Total Quality Management & Business Excellence"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-task-uncertainty-2024-2",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Francisco Javier Blanco-Encomienda"
+    },
+    {
+      "@id": "https://doi.org/10.1080/14783363.2024.2332897",
+      "@type": "https://schema.org/PropertyValue",
+      "https://schema.org/name": "10.1080/14783363.2024.2332897",
+      "https://schema.org/url": {
+        "@id": "https://doi.org/10.1080/14783363.2024.2332897"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#method-task-uncertainty-2024",
+      "@type": "https://schema.org/DefinedTerm",
+      "https://schema.org/name": "Survey of 248 valid respondents in Iraqi chemical industry units; PLS-SEM and conditional process modelling."
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication",
+      "@type": "https://schema.org/ScholarlyArticle",
+      "https://schema.org/name": "The Role of Balanced Scorecard to Raise the Financial Performance of SME’s Supply Chain",
+      "https://schema.org/url": {
+        "@id": "https://excelingtech.co.uk/ojs/index.php/IJSCM/article/view/2361"
+      },
+      "https://schema.org/isPartOf": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#venue-International%20Journal%20of%20Supply%20Chain%20Management"
+        }
+      ],
+      "https://schema.org/author": [
+        {
+          "@id": "https://orcid.org/0000-0002-4425-5035"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-balanced-scorecard-2019-2"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-balanced-scorecard-2019-3"
+        }
+      ],
+      "https://schema.org/measurementTechnique": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#method-balanced-scorecard-2019"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#venue-International%20Journal%20of%20Supply%20Chain%20Management",
+      "@type": "https://schema.org/Periodical",
+      "https://schema.org/name": "International Journal of Supply Chain Management"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-balanced-scorecard-2019-2",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Ghaith Hakim Malik"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-balanced-scorecard-2019-3",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Hasan Talib Hashim"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#method-balanced-scorecard-2019",
+      "@type": "https://schema.org/DefinedTerm",
+      "https://schema.org/name": "Applied correlational questionnaire study, stratified sample of 286 from population of 1,122; Pearson correlations and regression."
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/abc-pricing-2019.html#publication",
+      "@type": "https://schema.org/ScholarlyArticle",
+      "https://schema.org/name": "Investigating the Effect of Using Activity Based Costing (ABC) on Captive Product Pricing System in Internet Supply Chain Services",
+      "https://schema.org/url": {
+        "@id": "https://ojs.excelingtech.co.uk/index.php/IJSCM/article/view/2525"
+      },
+      "https://schema.org/isPartOf": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#venue-International%20Journal%20of%20Supply%20Chain%20Management"
+        }
+      ],
+      "https://schema.org/author": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-abc-pricing-2019-1"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-4425-5035"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/#author-abc-pricing-2019-3"
+        }
+      ],
+      "https://schema.org/measurementTechnique": [
+        {
+          "@id": "https://khalidaljasimee.github.io/#method-abc-pricing-2019"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/activity-based-costing.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-abc-pricing-2019-1",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Ghaith Hakim Malik"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#author-abc-pricing-2019-3",
+      "@type": "https://schema.org/Person",
+      "https://schema.org/name": "Gnan Abed Kachi Alhasan"
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/#method-abc-pricing-2019",
+      "@type": "https://schema.org/DefinedTerm",
+      "https://schema.org/name": "Descriptive library-based review; no original survey or experimental effect estimate reported."
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Participative budgeting",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/participative-budgeting.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Budgetary slack",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/budgetary-slack.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/task-uncertainty.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Task uncertainty",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/task-uncertainty.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/public-budgeting.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Public budgeting and institutional performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/public-budgeting.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Goal-setting theory and budget characteristics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/goal-setting-theory.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/psychological-empowerment.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Psychological empowerment",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/psychological-empowerment.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Financial inclusion research landscape",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/financial-inclusion.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/digital-finance.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Digital finance and fintech",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/digital-finance.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/financial-literacy.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Financial literacy and inclusion",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/financial-literacy.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Artificial intelligence in accounting and auditing education",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/tam-tpb.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Technology Acceptance Model and Theory of Planned Behavior",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/tam-tpb.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/organizational-culture.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Organizational culture and accounting digitalization",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/organizational-culture.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/digital-transformation.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Digital transformation and modern accounting practices",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/digital-transformation.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/accounting-information-quality.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Accounting information quality",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/accounting-information-quality.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "ICT and industrial managerial performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/ict-industrial-performance.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/staff-capacity.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Staff capacity",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/staff-capacity.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Organizational commitment",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/organizational-commitment.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Balanced scorecard in SME supply chains",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/balanced-scorecard.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/activity-based-costing.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Activity-based costing and captive pricing",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/activity-based-costing.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Management accounting in supply chains",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/supply-chain-management.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/pls-sem.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Partial least squares structural equation modelling (PLS-SEM)",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/pls-sem.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/fsqca.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Fuzzy-set qualitative comparative analysis (fsQCA)",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/fsqca.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Necessary condition analysis (NCA)",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/bibliometric-analysis.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Bibliometric analysis and science mapping",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/bibliometric-analysis.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept",
+      "@type": "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://schema.org/name": "Moderated mediation analysis",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/topics/moderated-mediation.html"
+      }
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-01",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget participation → employee performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-01"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/public-budgeting.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-02",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget goal clarity → employee performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-02"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-03",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget goal commitment → employee performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-03"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-04",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget goal difficulty → employee performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-04"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/public-budgeting.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-05",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Empowerment × goal difficulty → employee performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-05"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/psychological-empowerment.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-06",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Goal commitment",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-06"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-07",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Goal difficulty",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-07"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-08",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget participation",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-08"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-09",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Goal clarity",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-09"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-10",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Configuration 1",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-10"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/fsqca.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-11",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Configuration 2",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-11"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/fsqca.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-12",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Configuration 3",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-12"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/fsqca.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-13",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Configuration 4",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-13"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-14",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Overall solution",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-14"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/fsqca.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-15",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget goal commitment",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-15"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-16",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget participation",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-16"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-17",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Goal clarity",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-17"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-18",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Goal difficulty",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/public-budgeting-2026.html#public-budgeting-2026-18"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-01",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Final Scopus/ABDC corpus",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-01"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/bibliometric-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-02",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Publication sources",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-02"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-03",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Keyword co-occurrence themes",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/financial-inclusion-2026.html#financial-inclusion-2026-03"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/financial-inclusion-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/financial-inclusion.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/digital-finance.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/bibliometric-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-01",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting → staff capacity",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-01"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/staff-capacity.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-02",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Staff capacity → managerial performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-02"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/staff-capacity.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-03",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting → organizational commitment",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-03"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-04",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Organizational commitment → managerial performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-04"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-05",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "ICT → staff capacity",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-05"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-06",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "ICT → organizational commitment",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-06"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-07",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "ICT → managerial performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-07"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-08",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting → staff capacity → managerial performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-08"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/staff-capacity.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-09",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting → organizational commitment → managerial performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-09"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/organizational-commitment.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-10",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Total indirect association",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-10"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-11",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "ICT × participative budgeting → staff capacity → managerial performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-11"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-12",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "ICT × participative budgeting → organizational commitment → managerial performance",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ict-industrial-performance-2026.html#ict-industrial-performance-2026-12"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/ict-industrial-performance.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-01",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Attitude → technology adoption",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-01"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/tam-tpb.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-02",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Perceived ease of use → technology adoption",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-02"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/tam-tpb.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-03",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Perceived usefulness → technology adoption",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-03"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/tam-tpb.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-04",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Subjective norms → technology adoption",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-04"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/ai-accounting-auditing.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/tam-tpb.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-05",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Perceived usefulness",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-05"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-06",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Perceived ease of use",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-06"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-07",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Attitude",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-07"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-08",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Subjective norms",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/ai-accounting-2025.html#ai-accounting-2025-08"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/necessary-condition-analysis.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-01",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Digital transformation → digital accounting",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-01"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/digital-transformation.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-02",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Digital transformation → accounting information quality",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-02"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/digital-transformation.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/accounting-information-quality.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-03",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Culture × transformation → digital accounting",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-03"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/organizational-culture.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-04",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Culture × transformation → information quality",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/organizational-culture-2025.html#organizational-culture-2025-04"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/organizational-culture.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/accounting-information-quality.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-01",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting → budgetary slack",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-01"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/participative-budgeting.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-02",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting → goal orientation",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-02"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-03",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Goal orientation → budgetary slack",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-03"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-04",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting → job-relevant information",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-04"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-05",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Job-relevant information → budgetary slack",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-05"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-06",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Task uncertainty → goal orientation",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-06"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-07",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Task uncertainty → job-relevant information",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-07"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-08",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting → goal orientation → slack",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-08"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/goal-setting-theory.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-09",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting → job-relevant information → slack",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-09"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/budgetary-slack.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-10",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Task uncertainty × participation → goal orientation → slack",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-10"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/task-uncertainty.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-11",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Task uncertainty × participation → job-relevant information → slack",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/task-uncertainty-2024.html#task-uncertainty-2024-11"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/task-uncertainty.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/moderated-mediation.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-01",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Balanced scorecard ↔ value management",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-01"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-02",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Balanced scorecard ↔ risk control",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-02"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-03",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Balanced scorecard ↔ cost control",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/balanced-scorecard-2019.html#balanced-scorecard-2019-03"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/balanced-scorecard-2019.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/balanced-scorecard.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/evidence/abc-pricing-2019.html#abc-pricing-2019-01",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Activity-based costing and captive service pricing",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/evidence/abc-pricing-2019.html#abc-pricing-2019-01"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/abc-pricing-2019.html#publication"
+        }
+      ],
+      "https://schema.org/about": [
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/activity-based-costing.html#concept"
+        },
+        {
+          "@id": "https://khalidaljasimee.github.io/topics/supply-chain-management.html#concept"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m1",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budget — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m2",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budgetary slack — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m3",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Goal orientation — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#task-uncertainty-2024-m4",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Job-relevant information — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/task-uncertainty-2024.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m1",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Participative budgeting — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m2",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Staff capacity — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m3",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Organizational commitment — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m4",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Information communication technology — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ict-industrial-performance-2026-m5",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Managerial performance — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ict-industrial-performance-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m1",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Perceived usefulness — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m2",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Perceived ease of use — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m3",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Attitude towards technology — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m4",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Subjective norms — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#ai-accounting-2025-m5",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Technology adoption — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/ai-accounting-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m1",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Digital transformation in accounting — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m2",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Employee skill level — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m3",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Organizational culture — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m4",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Process automation — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m5",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Quality of accounting information — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#organizational-culture-2025-m6",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Technology invitation (printed label) — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/organizational-culture-2025.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m1",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget participation — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m2",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget goal clarity — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m3",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget goal commitment — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m4",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Budget goal difficulty — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m5",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Employee performance — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m6",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Meaning — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m7",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Competence — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m8",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Self-determination — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    },
+    {
+      "@id": "https://khalidaljasimee.github.io/atlas.html#public-budgeting-2026-m9",
+      "@type": "https://schema.org/CreativeWork",
+      "https://schema.org/name": "Impact — measurement metrics",
+      "https://schema.org/url": {
+        "@id": "https://khalidaljasimee.github.io/atlas.html"
+      },
+      "https://schema.org/isBasedOn": [
+        {
+          "@id": "https://khalidaljasimee.github.io/public-budgeting-2026.html#publication"
+        }
+      ]
+    }
+  ]
+}
