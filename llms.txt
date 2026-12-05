@@ -1,0 +1,21 @@
+# Al Jasimee Research Hub
+
+> Research discovery resource for eight publications by Khalid Hasan Al Jasimee and coauthors, 2019–2026. Pages contain research summaries, not publisher abstracts. Cite the original publications and verify findings and limitations against the original text.
+
+## Research publications
+
+- [Goal-setting meets public budgeting: How budget characteristics drive institutional development, a symmetric–asymmetric hybrid approach (PLS-SEM, fsQCA) with MCDM analysis](https://khalidaljasimee.github.io/public-budgeting-2026.html): Psychological empowerment moderated associations of budget participation, goal clarity and goal commitment with performance; the goal difficulty interaction was not significant. The study reports multiple fsQCA configurations and identifies commitment and participation as top MCDM priorities. Original publication: https://doi.org/10.1016/j.ssaho.2026.102886
+- [Mapping Two Decades of Financial Inclusion Research: A Bibliometric Review Based on the ABDC-Ranked Journals](https://khalidaljasimee.github.io/financial-inclusion-2026.html): Four major clusters: financial access and development, digital finance and fintech, financial literacy, and inclusive growth. The authors report 301 sources and notable growth after 2010. Original publication: https://doi.org/10.1007/978-3-032-15806-2_11
+- [Predicting the performance of industrial enterprises through ICT-enabled processes: the interplay of staff capacity and organizational commitment](https://khalidaljasimee.github.io/ict-industrial-performance-2026.html): Staff capacity and organizational commitment mediated associations between participative budgeting and managerial performance. ICT strengthened both indirect relationships (Table 7). Original publication: https://doi.org/10.1108/BPMJ-06-2025-0912
+- [Identifying NCA for Artificial Intelligence in Accounting and Auditing: Evidence from TAM and TPB Models](https://khalidaljasimee.github.io/ai-accounting-2025.html): Table 3 reports positive associations of perceived usefulness, perceived ease of use, attitude and subjective norms with technology adoption. Ease of use has the largest reported direct path coefficient. Original publication: https://doi.org/10.24818/18423264/59.4.25.06
+- [The Role of Organizational Culture in Digital Transformation and Modern Accounting Practices Among Jordanian SMEs](https://khalidaljasimee.github.io/organizational-culture-2025.html): Digital transformation was positively associated with accounting digitalization and accounting information quality. Table 6 reports negative interaction coefficients for organizational culture in both relationships. Original publication: https://doi.org/10.3390/jrfm18030147
+- [Decoding task uncertainty: moderating effects on participative budgeting and budgetary slack dynamics](https://khalidaljasimee.github.io/task-uncertainty-2024.html): Participative budgeting was positively associated with budgetary slack. Goal orientation and job-relevant information mediated the association, and task uncertainty weakened the mediation relationships. Original publication: https://doi.org/10.1080/14783363.2024.2332897
+- [The Role of Balanced Scorecard to Raise the Financial Performance of SME’s Supply Chain](https://khalidaljasimee.github.io/balanced-scorecard-2019.html): Positive correlations between balanced scorecard and value management (r=0.434), risk control (r=0.553) and cost control (r=0.506).
+- [Investigating the Effect of Using Activity Based Costing (ABC) on Captive Product Pricing System in Internet Supply Chain Services](https://khalidaljasimee.github.io/abc-pricing-2019.html): The authors propose that ABC can improve cost identification and support more competitive pricing of secondary internet supply-chain services.
+
+## Bibliographic resources
+
+- [Research metadata (JSON)](https://khalidaljasimee.github.io/research.json)
+- [BibTeX references](https://khalidaljasimee.github.io/references.bib)
+- [Researcher ORCID](https://orcid.org/0000-0002-4425-5035)
+- [Sitemap](https://khalidaljasimee.github.io/sitemap.xml)
