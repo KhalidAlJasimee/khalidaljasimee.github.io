@@ -1,0 +1,3 @@
+# Rights and reuse
+
+Original papers remain subject to the rights of their authors and publishers. This repository does not grant rights to publisher PDFs or third-party content. No participant-level data is provided. Public access to extracted aggregate values is not an assertion that all database or copyright permissions have been secured. New companion templates, software and text have no blanket redistribution license assigned in this release; obtain the rights holder's explicit license decision before external deposit. Cite original works for findings.

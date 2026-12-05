@@ -1,0 +1,1 @@
+"use strict";(()=>{const q=document.querySelector("#hub-search"),c=document.querySelector("#hub-count"),rows=[...document.querySelectorAll("#hub-cards article")];function update(){let n=0;for(const r of rows){r.hidden=!r.textContent.toLowerCase().includes(q.value.trim().toLowerCase());if(!r.hidden)n++}c.textContent=n+" resources"}q.addEventListener("input",update);update()})();

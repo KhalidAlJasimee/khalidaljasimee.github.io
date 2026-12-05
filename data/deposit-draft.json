@@ -1,0 +1,63 @@
+{
+  "status": "draft metadata only; no deposit or license grant",
+  "title": "AGRDI research companion data and educational tools",
+  "creators": [
+    {
+      "name": "Al Jasimee, Khalid Hasan",
+      "orcid": "0000-0002-4425-5035"
+    }
+  ],
+  "description": "Selected published aggregate evidence, bibliographic metadata, topic links and educational tools. Not original participant data or a new journal article.",
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.ssaho.2026.102886",
+      "scheme": "doi",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "10.1007/978-3-032-15806-2_11",
+      "scheme": "doi",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "10.1108/BPMJ-06-2025-0912",
+      "scheme": "doi",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "10.24818/18423264/59.4.25.06",
+      "scheme": "doi",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "10.3390/jrfm18030147",
+      "scheme": "doi",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "10.1080/14783363.2024.2332897",
+      "scheme": "doi",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "keywords": [
+    "management accounting",
+    "research evidence",
+    "budgeting",
+    "research methodology"
+  ],
+  "url": "https://khalidaljasimee.github.io/",
+  "license": null,
+  "files": [
+    "data/evidence.csv",
+    "data/measurement-quality.csv",
+    "research-evidence.json",
+    "publications.json",
+    "DATA-DICTIONARY.md"
+  ],
+  "approval_required": [
+    "Confirm rights to redistribute selected table-derived data and text",
+    "Select suitable license",
+    "Confirm coauthor and publisher permissions where applicable"
+  ]
+}

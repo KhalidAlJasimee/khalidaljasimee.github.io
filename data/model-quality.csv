@@ -1,0 +1,6 @@
+id,publication_id,construct,r2,adjusted_r2,q2,table,page,source_url,notes
+"task-model-1","task-uncertainty-2024","Budgetary slack","0.58","0.577","0.406","3","article p. 10; PDF p. 11","https://doi.org/10.1080/14783363.2024.2332897","As printed. Q-square is not a causal effect. Model-wide SRMR 0.085; NFI 0.828."
+"task-model-2","task-uncertainty-2024","Goal orientation","0.412","0.411","0.406","3","article p. 10; PDF p. 11","https://doi.org/10.1080/14783363.2024.2332897","As printed. Q-square is not a causal effect. Model-wide SRMR 0.085; NFI 0.828."
+"task-model-3","task-uncertainty-2024","Job-relevant information","0.275","0.273","0.267","3","article p. 10; PDF p. 11","https://doi.org/10.1080/14783363.2024.2332897","As printed. Q-square is not a causal effect. Model-wide SRMR 0.085; NFI 0.828."
+"ict-model-1","ict-industrial-performance-2026","Managerial performance","0.655",,"0.537","4","printed p. 13","https://doi.org/10.1108/BPMJ-06-2025-0912","Q²predict, not necessarily comparable to other Q² definitions. Estimated model SRMR 0.056; NFI 0.859."
+"goal-model-1","public-budgeting-2026","Employee performance","0.724",,"0.652","section 4.1.2","PDF p. 8","https://doi.org/10.1016/j.ssaho.2026.102886","Reported in text, not independently recomputed."

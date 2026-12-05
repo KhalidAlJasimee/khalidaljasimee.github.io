@@ -15,3 +15,18 @@ research.json, publications.json, research-topics.json, research-evidence.json, 
 
 ## Maintenance
 Static HTML on GitHub Pages; preserve stable URLs, sitemap, robots.txt and verification file. For corrections, compare original PDF and update both the evidence record and the corresponding dossier and topic. Record changes in Git history. New pages must link from a catalogue and carry self-canonical URLs. llms.txt is experimental, not a discovery guarantee. No external registrations or citation claims are inferred from these files.
+
+## AGRDI initiative
+
+- [Evidence Atlas](https://khalidaljasimee.github.io/atlas.html)
+- [Scientific Knowledge Graph](https://khalidaljasimee.github.io/knowledge-graph.html)
+- [Applied Research Methodology Hub](https://khalidaljasimee.github.io/methodology.html)
+- [Open Research Resources Center](https://khalidaljasimee.github.io/resources.html)
+- [Free Academic Research Tools](https://khalidaljasimee.github.io/tools.html)
+- [Research Encyclopedia](https://khalidaljasimee.github.io/encyclopedia.html)
+- [Academic identity](https://khalidaljasimee.github.io/identity.html)
+- [Academic outreach](https://khalidaljasimee.github.io/outreach.html)
+- [Citation observatory](https://khalidaljasimee.github.io/impact.html)
+- [Deposit preparation](https://khalidaljasimee.github.io/deposit.html)
+
+See PROJECT-ROADMAP.md, DATA-DICTIONARY.md, RIGHTS.md and CHANGELOG.md. The new atlas is selected secondary evidence, not raw data. The citation observatory does not claim stored metrics.
